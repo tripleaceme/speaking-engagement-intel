@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-28T15:11:28.564408+00:00",
+  "generated_at": "2026-11-29T15:14:16.568673+00:00",
   "speaker": {
     "name": "Ayoade Adegbite",
     "title": "Senior Analytics Engineer | Open Source Creator | Data Analytics Instructor",
     "tagline": "Building scalable analytics infrastructure and teaching teams to do the same"
   },
   "summary": {
-    "total_cfps_discovered": 158,
-    "open_cfps": 69,
+    "total_cfps_discovered": 159,
+    "open_cfps": 70,
     "expired_cfps": 89,
     "total_applications": 135,
     "drafts": 46,
@@ -18,11 +18,11 @@
     "expired_apps": 89,
     "acceptance_rate": 0.0,
     "high_priority_cfps": 0,
-    "last_crawled": "2026-11-28T15:11:27.951695+00:00",
+    "last_crawled": "2026-11-29T15:14:15.438781+00:00",
     "sources_checked": 9,
     "travel_yes": 4,
     "travel_partial": 3,
-    "travel_unknown": 62
+    "travel_unknown": 63
   },
   "timeline": [
     {
@@ -93,7 +93,7 @@
   "source_breakdown": [
     {
       "source": "callfordataspeakers",
-      "count": 85
+      "count": 86
     },
     {
       "source": "confs.tech",
@@ -115,20 +115,20 @@
   "priority_breakdown": {
     "high": 0,
     "medium": 2,
-    "low": 67
+    "low": 68
   },
   "tag_cloud": [
     {
       "tag": "ai",
-      "count": 67
+      "count": 68
     },
     {
       "tag": "web",
-      "count": 61
+      "count": 62
     },
     {
       "tag": "data",
-      "count": 54
+      "count": 55
     },
     {
       "tag": "open-source",
@@ -136,15 +136,15 @@
     },
     {
       "tag": "database",
-      "count": 47
+      "count": 48
+    },
+    {
+      "tag": "cloud",
+      "count": 42
     },
     {
       "tag": "leadership",
       "count": 42
-    },
-    {
-      "tag": "cloud",
-      "count": 41
     },
     {
       "tag": "education",
@@ -168,11 +168,11 @@
     },
     {
       "tag": "in-person",
-      "count": 16
+      "count": 17
     },
     {
       "tag": "external",
-      "count": 16
+      "count": 17
     },
     {
       "tag": "cfp",
@@ -281,12 +281,12 @@
         "database",
         "ai"
       ],
-      "score": 0.422,
+      "score": 0.452,
       "priority": "medium",
       "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
       "tag_relevance": 0.337,
       "talk_match": 0.078,
-      "urgency": 0.8,
+      "urgency": 1.0,
       "travel_sponsorship": "unknown",
       "event_type": "usergroup"
     },
@@ -1003,6 +1003,26 @@
       "event_location": "Austin, Texas, United States"
     },
     {
+      "id": "d4edab1a1a5ed437",
+      "cfp_title": "Groningen Data Platform Meetup Lighting Talks!",
+      "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
+      "cfp_source": "callfordataspeakers",
+      "cfp_url": "https://sessionize.com/groningen-data-platform-meetup-lighting",
+      "deadline": "2026-12-06",
+      "event_date": "2026-12-17",
+      "status": "draft",
+      "score": 0.452,
+      "priority": "medium",
+      "created_at": "2026-10-22T11:19:31.686463+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": "",
+      "travel_sponsorship": "unknown",
+      "match_reason": "Conference themes align with 'ai' (score: 6.5)",
+      "is_online": true,
+      "event_location": "Teams"
+    },
+    {
       "id": "5e1414e189fef8fd",
       "cfp_title": "San Diego SQL Server User Group",
       "talk_title": "From Stored Procedures to dbt: Modernizing Legacy SQL Without Breaking Production",
@@ -1241,26 +1261,6 @@
       "match_reason": "Conference themes align with 'data' (score: 6.7)",
       "is_online": false,
       "event_location": "Nashville, Tennessee, United States"
-    },
-    {
-      "id": "d4edab1a1a5ed437",
-      "cfp_title": "Groningen Data Platform Meetup Lighting Talks!",
-      "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
-      "cfp_source": "callfordataspeakers",
-      "cfp_url": "https://sessionize.com/groningen-data-platform-meetup-lighting",
-      "deadline": "2026-12-06",
-      "event_date": "2026-12-17",
-      "status": "draft",
-      "score": 0.422,
-      "priority": "medium",
-      "created_at": "2026-10-22T11:19:31.686463+00:00",
-      "submitted_at": null,
-      "response_at": null,
-      "notes": "",
-      "travel_sponsorship": "unknown",
-      "match_reason": "Conference themes align with 'ai' (score: 6.5)",
-      "is_online": true,
-      "event_location": "Teams"
     },
     {
       "id": "ff9a70eb4d6e1d74",
@@ -3539,7 +3539,7 @@
       "title": "Groningen Data Platform Meetup Lighting Talks!",
       "deadline": "2026-12-06",
       "source": "callfordataspeakers",
-      "score": 0.422,
+      "score": 0.452,
       "url": "https://sessionize.com/groningen-data-platform-meetup-lighting",
       "travel_sponsorship": "unknown",
       "location": "Teams"

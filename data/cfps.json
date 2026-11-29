@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "last_crawled": "2026-11-28T15:11:27.951695+00:00",
-    "total_cfps": 158,
-    "open_cfps": 69,
+    "last_crawled": "2026-11-29T15:14:15.438781+00:00",
+    "total_cfps": 159,
+    "open_cfps": 70,
     "sources_checked": 9,
-    "new_this_run": 0,
+    "new_this_run": 1,
     "expired_this_run": 0,
     "travel_sponsorship_yes": 4,
     "travel_sponsorship_partial": 3,
-    "last_scored": "2026-11-28T15:11:28.442273+00:00",
+    "last_scored": "2026-11-29T15:14:16.464823+00:00",
     "high_priority": 0,
     "medium_priority": 2,
     "above_threshold": 46
@@ -10045,10 +10045,10 @@
       ],
       "enriched_at": "2026-10-22T11:19:31.533851+00:00",
       "match_scores": {
-        "composite_score": 0.422,
+        "composite_score": 0.452,
         "tag_relevance": 0.337,
         "talk_match_score": 0.078,
-        "urgency_score": 0.8,
+        "urgency_score": 1.0,
         "format_score": 0.8,
         "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
         "suggested_talk_level": "beginner",
@@ -10931,6 +10931,61 @@
         "suggested_talk_level": "beginner",
         "priority": "low",
         "travel_sponsorship": "partial"
+      }
+    },
+    {
+      "id": "aed90cc50518bd1b",
+      "source": "callfordataspeakers",
+      "title": "Day of Data Lima 2026",
+      "url": "https://sessionize.com/dayofdatalima2026",
+      "cfp_url": "https://sessionize.com/dayofdatalima2026",
+      "description": "Data external \u2014 Bloom Tower, Av. Javier Prado Oeste 2501, Magdalena del Mar 15076, Lima - Peru,,",
+      "tags": [
+        "in-person",
+        "external",
+        "ai",
+        "cloud",
+        "database",
+        "data",
+        "web"
+      ],
+      "deadline": "",
+      "event_date": "2026-12-19",
+      "location": "Bloom Tower, Av. Javier Prado Oeste 2501, Magdalena del Mar 15076, Lima - Peru,,",
+      "is_online": false,
+      "travel_sponsorship": "unknown",
+      "event_type": "external",
+      "discovered_at": "2026-11-29T15:14:14.924768+00:00",
+      "status": "open",
+      "themes": [
+        {
+          "theme": "cloud",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "ai",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "web",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "database",
+          "confidence": 0.3333333333333333
+        }
+      ],
+      "enriched_at": "2026-11-29T15:14:16.395315+00:00",
+      "match_scores": {
+        "composite_score": 0.184,
+        "tag_relevance": 0.177,
+        "talk_match_score": 0.022,
+        "urgency_score": 0.1,
+        "format_score": 0.5,
+        "suggested_talk": "From Stored Procedures to dbt: Modernizing Legacy Data Workflows",
+        "suggested_talk_level": "intermediate",
+        "priority": "low",
+        "travel_sponsorship": "unknown"
       }
     }
   ]
