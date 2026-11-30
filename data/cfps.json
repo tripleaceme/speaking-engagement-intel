@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "last_crawled": "2026-11-29T15:14:15.438781+00:00",
-    "total_cfps": 159,
-    "open_cfps": 70,
+    "last_crawled": "2026-11-30T18:37:10.208359+00:00",
+    "total_cfps": 160,
+    "open_cfps": 71,
     "sources_checked": 9,
     "new_this_run": 1,
     "expired_this_run": 0,
     "travel_sponsorship_yes": 4,
     "travel_sponsorship_partial": 3,
-    "last_scored": "2026-11-29T15:14:16.464823+00:00",
+    "last_scored": "2026-11-30T18:37:11.205016+00:00",
     "high_priority": 0,
-    "medium_priority": 2,
-    "above_threshold": 46
+    "medium_priority": 3,
+    "above_threshold": 47
   },
   "cfps": [
     {
@@ -10985,6 +10985,87 @@
         "suggested_talk": "From Stored Procedures to dbt: Modernizing Legacy Data Workflows",
         "suggested_talk_level": "intermediate",
         "priority": "low",
+        "travel_sponsorship": "unknown"
+      }
+    },
+    {
+      "id": "61ea5f6609c37d27",
+      "source": "callfordataspeakers",
+      "title": "Triangle Area SQL Server User Group (TriPASS) 2027",
+      "url": "https://sessionize.com/tripass-2027",
+      "cfp_url": "https://sessionize.com/tripass-2027",
+      "description": "Triangle Area SQL Server User Group (TriPASS) 2027: Call for Speakers @ Sessionize. com/tripass/ \r\n                             \r\n                         \r\n                     \r\n                 \r\n                     \r\n                         \r\n                         The Triangle Area SQL Server User Group (TriPASS) meets on three Tuesdays monthly. We are looking for speakers for our 2027 lineup.",
+      "tags": [
+        "usergroup",
+        "data",
+        "education",
+        "cloud",
+        "ai",
+        "database",
+        "open-source",
+        "north america",
+        "web",
+        "python"
+      ],
+      "deadline": "2027-09-21",
+      "event_date": "2027-01-19",
+      "location": "Virtual",
+      "is_online": true,
+      "travel_sponsorship": "unknown",
+      "event_type": "usergroup",
+      "discovered_at": "2026-11-30T18:37:09.648214+00:00",
+      "status": "open",
+      "themes": [
+        {
+          "theme": "ai",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "data",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "open-source",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "cloud",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "web",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "python",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "database",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "education",
+          "confidence": 0.3333333333333333
+        }
+      ],
+      "categories": [
+        "across the data platform space",
+        "speakers for our 2027 lineup"
+      ],
+      "submission_fields": [
+        "topic"
+      ],
+      "enriched_at": "2026-11-30T18:37:11.130159+00:00",
+      "match_scores": {
+        "composite_score": 0.403,
+        "tag_relevance": 0.581,
+        "talk_match_score": 0.098,
+        "urgency_score": 0.2,
+        "format_score": 0.7,
+        "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
+        "suggested_talk_level": "beginner",
+        "priority": "medium",
         "travel_sponsorship": "unknown"
       }
     }

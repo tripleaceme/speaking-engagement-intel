@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-29T15:14:16.568673+00:00",
+  "generated_at": "2026-11-30T18:37:11.314086+00:00",
   "speaker": {
     "name": "Ayoade Adegbite",
     "title": "Senior Analytics Engineer | Open Source Creator | Data Analytics Instructor",
     "tagline": "Building scalable analytics infrastructure and teaching teams to do the same"
   },
   "summary": {
-    "total_cfps_discovered": 159,
-    "open_cfps": 70,
+    "total_cfps_discovered": 160,
+    "open_cfps": 71,
     "expired_cfps": 89,
-    "total_applications": 135,
-    "drafts": 46,
+    "total_applications": 136,
+    "drafts": 47,
     "submitted": 0,
     "accepted": 0,
     "rejected": 0,
@@ -18,11 +18,11 @@
     "expired_apps": 89,
     "acceptance_rate": 0.0,
     "high_priority_cfps": 0,
-    "last_crawled": "2026-11-29T15:14:15.438781+00:00",
+    "last_crawled": "2026-11-30T18:37:10.208359+00:00",
     "sources_checked": 9,
     "travel_yes": 4,
     "travel_partial": 3,
-    "travel_unknown": 63
+    "travel_unknown": 64
   },
   "timeline": [
     {
@@ -87,13 +87,13 @@
       "accepted": 0,
       "rejected": 0,
       "pending": 0,
-      "draft": 7
+      "draft": 8
     }
   ],
   "source_breakdown": [
     {
       "source": "callfordataspeakers",
-      "count": 86
+      "count": 87
     },
     {
       "source": "confs.tech",
@@ -114,33 +114,33 @@
   ],
   "priority_breakdown": {
     "high": 0,
-    "medium": 2,
+    "medium": 3,
     "low": 68
   },
   "tag_cloud": [
     {
       "tag": "ai",
-      "count": 68
+      "count": 69
     },
     {
       "tag": "web",
-      "count": 62
+      "count": 63
     },
     {
       "tag": "data",
-      "count": 55
+      "count": 56
     },
     {
       "tag": "open-source",
-      "count": 51
+      "count": 52
     },
     {
       "tag": "database",
-      "count": 48
+      "count": 49
     },
     {
       "tag": "cloud",
-      "count": 42
+      "count": 43
     },
     {
       "tag": "leadership",
@@ -148,7 +148,7 @@
     },
     {
       "tag": "education",
-      "count": 33
+      "count": 34
     },
     {
       "tag": "conference",
@@ -192,6 +192,10 @@
     },
     {
       "tag": "north america",
+      "count": 11
+    },
+    {
+      "tag": "usergroup",
       "count": 10
     },
     {
@@ -199,20 +203,16 @@
       "count": 9
     },
     {
-      "tag": "usergroup",
-      "count": 9
-    },
-    {
       "tag": "mobile",
       "count": 9
     },
     {
-      "tag": "cloudflare-workers",
+      "tag": "python",
       "count": 8
     },
     {
-      "tag": "python",
-      "count": 7
+      "tag": "cloudflare-workers",
+      "count": 8
     },
     {
       "tag": "speaker-management",
@@ -287,6 +287,31 @@
       "tag_relevance": 0.337,
       "talk_match": 0.078,
       "urgency": 1.0,
+      "travel_sponsorship": "unknown",
+      "event_type": "usergroup"
+    },
+    {
+      "id": "61ea5f6609c37d27",
+      "title": "Triangle Area SQL Server User Group (TriPASS) 2027",
+      "source": "callfordataspeakers",
+      "url": "https://sessionize.com/tripass-2027",
+      "deadline": "2027-09-21",
+      "event_date": "2027-01-19",
+      "location": "Virtual",
+      "is_online": true,
+      "tags": [
+        "usergroup",
+        "data",
+        "education",
+        "cloud",
+        "ai"
+      ],
+      "score": 0.403,
+      "priority": "medium",
+      "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
+      "tag_relevance": 0.581,
+      "talk_match": 0.098,
+      "urgency": 0.2,
       "travel_sponsorship": "unknown",
       "event_type": "usergroup"
     },
@@ -714,31 +739,6 @@
       "urgency": 0.1,
       "travel_sponsorship": "unknown",
       "event_type": ""
-    },
-    {
-      "id": "4362d7ebfbe3dc4a",
-      "title": "Capital Region Data Professionals",
-      "source": "callfordataspeakers",
-      "url": "https://sessionize.com/capital-area-sql-server-user-group",
-      "deadline": "2027-05-15",
-      "event_date": "2027-01-18",
-      "location": "Troy Web Consulting, 135 Mohawk St, Cohoes, NY 12047",
-      "is_online": false,
-      "tags": [
-        "leadership",
-        "web",
-        "open-source",
-        "database",
-        "usergroup"
-      ],
-      "score": 0.307,
-      "priority": "low",
-      "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
-      "tag_relevance": 0.331,
-      "talk_match": 0.137,
-      "urgency": 0.2,
-      "travel_sponsorship": "unknown",
-      "event_type": "usergroup"
     }
   ],
   "applications": [
@@ -1601,6 +1601,26 @@
       "match_reason": "Conference themes align with 'ai' (score: 8.5)",
       "is_online": false,
       "event_location": "Prague, Czechia"
+    },
+    {
+      "id": "418c2cf946630e07",
+      "cfp_title": "Triangle Area SQL Server User Group (TriPASS) 2027",
+      "talk_title": "Building Trust in Data: Documentation Automation & Quality Engineering at Scale",
+      "cfp_source": "callfordataspeakers",
+      "cfp_url": "https://sessionize.com/tripass-2027",
+      "deadline": "2027-09-21",
+      "event_date": "2027-01-19",
+      "status": "draft",
+      "score": 0.403,
+      "priority": "medium",
+      "created_at": "2026-11-30T18:37:11.261074+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": "",
+      "travel_sponsorship": "unknown",
+      "match_reason": "Conference themes align with 'data' (score: 8.3)",
+      "is_online": true,
+      "event_location": "Virtual"
     },
     {
       "id": "ff7950850daa5cb0",
@@ -3454,7 +3474,7 @@
     },
     {
       "title": "Building Trust in Data: Documentation Automation & Quality Engineering at Scale",
-      "applications": 29,
+      "applications": 30,
       "accepted": 0,
       "rejected": 0,
       "pending": 0,
