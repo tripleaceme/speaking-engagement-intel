@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "last_crawled": "2026-11-30T18:37:10.208359+00:00",
+    "last_crawled": "2026-12-02T01:30:01.312417+00:00",
     "total_cfps": 160,
     "open_cfps": 71,
     "sources_checked": 9,
-    "new_this_run": 1,
+    "new_this_run": 0,
     "expired_this_run": 0,
     "travel_sponsorship_yes": 4,
     "travel_sponsorship_partial": 3,
-    "last_scored": "2026-11-30T18:37:11.205016+00:00",
+    "last_scored": "2026-12-02T01:30:02.032204+00:00",
     "high_priority": 0,
     "medium_priority": 3,
-    "above_threshold": 47
+    "above_threshold": 49
   },
   "cfps": [
     {
@@ -8846,10 +8846,10 @@
       ],
       "enriched_at": "2026-09-14T12:04:59.471192+00:00",
       "match_scores": {
-        "composite_score": 0.333,
+        "composite_score": 0.363,
         "tag_relevance": 0.512,
         "talk_match_score": 0.078,
-        "urgency_score": 0.2,
+        "urgency_score": 0.4,
         "format_score": 0.5,
         "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
         "suggested_talk_level": "beginner",
@@ -9209,10 +9209,10 @@
       ],
       "enriched_at": "2026-09-28T13:11:06.313470+00:00",
       "match_scores": {
-        "composite_score": 0.366,
+        "composite_score": 0.396,
         "tag_relevance": 0.504,
         "talk_match_score": 0.098,
-        "urgency_score": 0.4,
+        "urgency_score": 0.6,
         "format_score": 0.5,
         "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
         "suggested_talk_level": "beginner",
@@ -9545,10 +9545,10 @@
       ],
       "enriched_at": "2026-10-05T13:53:23.589177+00:00",
       "match_scores": {
-        "composite_score": 0.274,
+        "composite_score": 0.304,
         "tag_relevance": 0.193,
         "talk_match_score": 0.022,
-        "urgency_score": 0.4,
+        "urgency_score": 0.6,
         "format_score": 0.7,
         "suggested_talk": "From Stored Procedures to dbt: Modernizing Legacy Data Workflows",
         "suggested_talk_level": "intermediate",
@@ -10734,10 +10734,10 @@
       ],
       "enriched_at": "2026-11-26T16:32:13.694651+00:00",
       "match_scores": {
-        "composite_score": 0.23,
+        "composite_score": 0.26,
         "tag_relevance": 0.18,
         "talk_match_score": 0.022,
-        "urgency_score": 0.4,
+        "urgency_score": 0.6,
         "format_score": 0.5,
         "suggested_talk": "From Stored Procedures to dbt: Modernizing Legacy Data Workflows",
         "suggested_talk_level": "intermediate",
@@ -10922,10 +10922,10 @@
       ],
       "enriched_at": "2026-11-27T16:18:33.487503+00:00",
       "match_scores": {
-        "composite_score": 0.234,
+        "composite_score": 0.264,
         "tag_relevance": 0.173,
         "talk_match_score": 0.08,
-        "urgency_score": 0.2,
+        "urgency_score": 0.4,
         "format_score": 0.6,
         "suggested_talk": "The Modern Data Stack on a Budget: Replacing $3K/month Tools with Open Source",
         "suggested_talk_level": "beginner",
