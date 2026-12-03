@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:30:02.153191+00:00",
+  "generated_at": "2026-12-03T06:29:42.321012+00:00",
   "speaker": {
     "name": "Ayoade Adegbite",
     "title": "Senior Analytics Engineer | Open Source Creator | Data Analytics Instructor",
@@ -7,20 +7,20 @@
   },
   "summary": {
     "total_cfps_discovered": 160,
-    "open_cfps": 71,
-    "expired_cfps": 89,
+    "open_cfps": 70,
+    "expired_cfps": 90,
     "total_applications": 138,
-    "drafts": 49,
+    "drafts": 48,
     "submitted": 0,
     "accepted": 0,
     "rejected": 0,
     "withdrawn": 0,
-    "expired_apps": 89,
+    "expired_apps": 90,
     "acceptance_rate": 0.0,
     "high_priority_cfps": 0,
-    "last_crawled": "2026-12-02T01:30:01.312417+00:00",
+    "last_crawled": "2026-12-03T06:29:41.714936+00:00",
     "sources_checked": 9,
-    "travel_yes": 4,
+    "travel_yes": 3,
     "travel_partial": 3,
     "travel_unknown": 64
   },
@@ -87,7 +87,7 @@
       "accepted": 0,
       "rejected": 0,
       "pending": 0,
-      "draft": 8
+      "draft": 7
     },
     {
       "month": "2026-12",
@@ -122,33 +122,33 @@
   ],
   "priority_breakdown": {
     "high": 0,
-    "medium": 3,
+    "medium": 2,
     "low": 68
   },
   "tag_cloud": [
     {
       "tag": "ai",
-      "count": 69
+      "count": 68
     },
     {
       "tag": "web",
-      "count": 63
+      "count": 62
     },
     {
       "tag": "data",
-      "count": 56
+      "count": 55
     },
     {
       "tag": "open-source",
-      "count": 52
+      "count": 51
     },
     {
       "tag": "database",
-      "count": 49
+      "count": 48
     },
     {
       "tag": "cloud",
-      "count": 43
+      "count": 42
     },
     {
       "tag": "leadership",
@@ -156,14 +156,14 @@
     },
     {
       "tag": "education",
-      "count": 34
-    },
-    {
-      "tag": "conference",
       "count": 33
     },
     {
       "tag": "devops",
+      "count": 32
+    },
+    {
+      "tag": "conference",
       "count": 32
     },
     {
@@ -248,31 +248,6 @@
     }
   ],
   "top_matches": [
-    {
-      "id": "e3f4ad143b14bbb1",
-      "title": "Microsoft Fabric + SQL Community Conference APAC",
-      "source": "callfordataspeakers",
-      "url": "https://sessionize.com/apac-microsoft-fabric-sql-conf/",
-      "deadline": "2026-12-02",
-      "event_date": "2027-04-06",
-      "location": "ICC Sydney",
-      "is_online": false,
-      "tags": [
-        "database",
-        "oceania",
-        "conference",
-        "education",
-        "data"
-      ],
-      "score": 0.47,
-      "priority": "medium",
-      "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
-      "tag_relevance": 0.503,
-      "talk_match": 0.078,
-      "urgency": 1.0,
-      "travel_sponsorship": "yes",
-      "event_type": "conference"
-    },
     {
       "id": "809bdc1dbcad9542",
       "title": "Groningen Data Platform Meetup Lighting Talks!",
@@ -747,6 +722,31 @@
       "urgency": 0.1,
       "travel_sponsorship": "unknown",
       "event_type": ""
+    },
+    {
+      "id": "4362d7ebfbe3dc4a",
+      "title": "Capital Region Data Professionals",
+      "source": "callfordataspeakers",
+      "url": "https://sessionize.com/capital-area-sql-server-user-group",
+      "deadline": "2027-05-15",
+      "event_date": "2027-01-18",
+      "location": "Troy Web Consulting, 135 Mohawk St, Cohoes, NY 12047",
+      "is_online": false,
+      "tags": [
+        "leadership",
+        "web",
+        "open-source",
+        "database",
+        "usergroup"
+      ],
+      "score": 0.307,
+      "priority": "low",
+      "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
+      "tag_relevance": 0.331,
+      "talk_match": 0.137,
+      "urgency": 0.2,
+      "travel_sponsorship": "unknown",
+      "event_type": "usergroup"
     }
   ],
   "applications": [
@@ -838,7 +838,7 @@
       "cfp_url": "https://sessionize.com/apac-microsoft-fabric-sql-conf/",
       "deadline": "2026-12-02",
       "event_date": "2027-04-06",
-      "status": "draft",
+      "status": "expired",
       "score": 0.47,
       "priority": "medium",
       "created_at": "2026-11-26T16:32:14.865482+00:00",
@@ -3595,15 +3595,6 @@
   ],
   "upcoming_deadlines": [
     {
-      "title": "Microsoft Fabric + SQL Community Conference APAC",
-      "deadline": "2026-12-02",
-      "source": "callfordataspeakers",
-      "score": 0.47,
-      "url": "https://sessionize.com/apac-microsoft-fabric-sql-conf/",
-      "travel_sponsorship": "yes",
-      "location": "ICC Sydney"
-    },
-    {
       "title": "Groningen Data Platform Meetup Lighting Talks!",
       "deadline": "2026-12-06",
       "source": "callfordataspeakers",
@@ -3683,6 +3674,15 @@
       "url": "https://sessionize.com/power-bi-fabric-barcelona-mar-2027",
       "travel_sponsorship": "unknown",
       "location": "La Fabrica &Co, Carrer del Doctor Trueta, 193, Sant Mart\u00ed, 08005 Barcelona"
+    },
+    {
+      "title": "Day of Data Jacksonville 2027",
+      "deadline": "2027-04-01",
+      "source": "callfordataspeakers",
+      "score": 0.219,
+      "url": "https://sessionize.com/dodjax2027",
+      "travel_sponsorship": "unknown",
+      "location": "Davis College of Business & Technology, Jacksonville University"
     }
   ]
 }

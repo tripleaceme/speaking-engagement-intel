@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "last_crawled": "2026-12-02T01:30:01.312417+00:00",
+    "last_crawled": "2026-12-03T06:29:41.714936+00:00",
     "total_cfps": 160,
-    "open_cfps": 71,
+    "open_cfps": 70,
     "sources_checked": 9,
     "new_this_run": 0,
-    "expired_this_run": 0,
-    "travel_sponsorship_yes": 4,
+    "expired_this_run": 1,
+    "travel_sponsorship_yes": 3,
     "travel_sponsorship_partial": 3,
-    "last_scored": "2026-12-02T01:30:02.032204+00:00",
+    "last_scored": "2026-12-03T06:29:42.228795+00:00",
     "high_priority": 0,
-    "medium_priority": 3,
-    "above_threshold": 49
+    "medium_priority": 2,
+    "above_threshold": 48
   },
   "cfps": [
     {
@@ -10818,7 +10818,7 @@
       "travel_sponsorship": "yes",
       "event_type": "conference",
       "discovered_at": "2026-11-26T16:32:11.856528+00:00",
-      "status": "open",
+      "status": "expired",
       "themes": [
         {
           "theme": "database",
@@ -10857,17 +10857,7 @@
         "topic"
       ],
       "enriched_at": "2026-11-26T16:32:14.772885+00:00",
-      "match_scores": {
-        "composite_score": 0.47,
-        "tag_relevance": 0.503,
-        "talk_match_score": 0.078,
-        "urgency_score": 1.0,
-        "format_score": 0.6,
-        "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
-        "suggested_talk_level": "beginner",
-        "priority": "medium",
-        "travel_sponsorship": "yes"
-      }
+      "match_scores": null
     },
     {
       "id": "4dd083e5c77f9743",
