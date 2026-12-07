@@ -1,16 +1,16 @@
 {
   "metadata": {
-    "last_crawled": "2026-12-06T15:21:48.115885+00:00",
-    "total_cfps": 160,
-    "open_cfps": 70,
+    "last_crawled": "2026-12-07T18:42:26.601069+00:00",
+    "total_cfps": 162,
+    "open_cfps": 71,
     "sources_checked": 9,
-    "new_this_run": 0,
-    "expired_this_run": 0,
+    "new_this_run": 2,
+    "expired_this_run": 1,
     "travel_sponsorship_yes": 3,
     "travel_sponsorship_partial": 3,
-    "last_scored": "2026-12-06T15:21:48.594119+00:00",
+    "last_scored": "2026-12-07T18:42:27.955247+00:00",
     "high_priority": 0,
-    "medium_priority": 2,
+    "medium_priority": 1,
     "above_threshold": 48
   },
   "cfps": [
@@ -10009,7 +10009,7 @@
       "travel_sponsorship": "unknown",
       "event_type": "usergroup",
       "discovered_at": "2026-10-22T11:19:30.333369+00:00",
-      "status": "open",
+      "status": "expired",
       "themes": [
         {
           "theme": "ai",
@@ -10044,17 +10044,7 @@
         "twitter"
       ],
       "enriched_at": "2026-10-22T11:19:31.533851+00:00",
-      "match_scores": {
-        "composite_score": 0.452,
-        "tag_relevance": 0.337,
-        "talk_match_score": 0.078,
-        "urgency_score": 1.0,
-        "format_score": 0.8,
-        "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
-        "suggested_talk_level": "beginner",
-        "priority": "medium",
-        "travel_sponsorship": "unknown"
-      }
+      "match_scores": null
     },
     {
       "id": "a79ab6d96e7d016e",
@@ -11056,6 +11046,131 @@
         "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
         "suggested_talk_level": "beginner",
         "priority": "medium",
+        "travel_sponsorship": "unknown"
+      }
+    },
+    {
+      "id": "5eee9e915deecd39",
+      "source": "dev.to",
+      "title": "College Football Playoff Bracket 2026: The Seeding Rules Explained",
+      "url": "https://dev.to/dsg319/college-football-playoff-bracket-2026-the-seeding-rules-explained-16oi",
+      "cfp_url": "https://dev.to/dsg319/college-football-playoff-bracket-2026-the-seeding-rules-explained-16oi",
+      "description": "The college football playoff bracket 2026 is finalized Sunday. See who has clinched, how the 12-team field works and the four debates the committee must settle.",
+      "tags": [
+        "leadership",
+        "ai",
+        "cfp",
+        "open-source",
+        "web",
+        "football",
+        "collegefootball",
+        "sports"
+      ],
+      "deadline": "",
+      "event_date": "",
+      "location": "",
+      "is_online": true,
+      "travel_sponsorship": "unknown",
+      "event_type": "",
+      "discovered_at": "2026-12-07T18:42:13.926739+00:00",
+      "status": "open",
+      "themes": [
+        {
+          "theme": "web",
+          "confidence": 1.0
+        },
+        {
+          "theme": "open-source",
+          "confidence": 1.0
+        },
+        {
+          "theme": "ai",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "leadership",
+          "confidence": 0.6666666666666666
+        }
+      ],
+      "submission_fields": [
+        "title",
+        "takeaway",
+        "photo"
+      ],
+      "enriched_at": "2026-12-07T18:42:27.337757+00:00",
+      "match_scores": {
+        "composite_score": 0.167,
+        "tag_relevance": 0.0,
+        "talk_match_score": 0.04,
+        "urgency_score": 0.1,
+        "format_score": 0.7,
+        "suggested_talk": "The Modern Data Stack on a Budget: Replacing $3K/month Tools with Open Source",
+        "suggested_talk_level": "beginner",
+        "priority": "low",
+        "travel_sponsorship": "unknown"
+      }
+    },
+    {
+      "id": "a7bd95f6c610d9d3",
+      "source": "callfordataspeakers",
+      "title": "Data C\u00e9il\u00ed 2027",
+      "url": "https://sessionize.com/data-ceili-2027",
+      "cfp_url": "https://sessionize.com/data-ceili-2027",
+      "description": "Data C\u00e9il\u00ed 2027: Call for Speakers @ Sessionize. ie/ \r\n                             \r\n                         \r\n                     \r\n                 \r\n                     \r\n                         \r\n                         Data C\u00e9il\u00ed 2027 is a free, in-person data platform event focusing taking place in Dublin, Ireland. Pre-cons taking place on the 11th of June with the main event is running on the 17th of June 2027.",
+      "tags": [
+        "data",
+        "ai",
+        "open-source",
+        "web",
+        "europe",
+        "education",
+        "conference"
+      ],
+      "deadline": "",
+      "event_date": "2027-06-17",
+      "location": "Dublin, Ireland",
+      "is_online": false,
+      "travel_sponsorship": "unknown",
+      "event_type": "conference",
+      "discovered_at": "2026-12-07T18:42:25.645700+00:00",
+      "status": "open",
+      "themes": [
+        {
+          "theme": "ai",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "web",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "open-source",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "education",
+          "confidence": 0.3333333333333333
+        }
+      ],
+      "categories": [
+        "from beginner to advanced! pre"
+      ],
+      "speaker_perks": {
+        "honorarium": true
+      },
+      "submission_fields": [
+        "topic"
+      ],
+      "enriched_at": "2026-12-07T18:42:27.892360+00:00",
+      "match_scores": {
+        "composite_score": 0.26,
+        "tag_relevance": 0.344,
+        "talk_match_score": 0.08,
+        "urgency_score": 0.1,
+        "format_score": 0.5,
+        "suggested_talk": "The Modern Data Stack on a Budget: Replacing $3K/month Tools with Open Source",
+        "suggested_talk_level": "beginner",
+        "priority": "low",
         "travel_sponsorship": "unknown"
       }
     }
