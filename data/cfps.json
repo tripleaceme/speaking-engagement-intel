@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "last_crawled": "2026-12-07T18:42:26.601069+00:00",
-    "total_cfps": 162,
-    "open_cfps": 71,
+    "last_crawled": "2026-12-08T17:48:33.353280+00:00",
+    "total_cfps": 164,
+    "open_cfps": 73,
     "sources_checked": 9,
     "new_this_run": 2,
-    "expired_this_run": 1,
+    "expired_this_run": 0,
     "travel_sponsorship_yes": 3,
     "travel_sponsorship_partial": 3,
-    "last_scored": "2026-12-07T18:42:27.955247+00:00",
+    "last_scored": "2026-12-08T17:48:36.255911+00:00",
     "high_priority": 0,
-    "medium_priority": 1,
-    "above_threshold": 48
+    "medium_priority": 2,
+    "above_threshold": 50
   },
   "cfps": [
     {
@@ -11172,6 +11172,246 @@
         "suggested_talk_level": "beginner",
         "priority": "low",
         "travel_sponsorship": "unknown"
+      }
+    },
+    {
+      "id": "1e8814e26bdeaa55",
+      "source": "callfordataspeakers",
+      "title": "SQLBits 2027",
+      "url": "https://sqlbits.com/speak/?utm_source=Callfordata&utm_medium=alert&utm_campaign=Callforspeaker",
+      "cfp_url": "https://sqlbits.com/speak/?utm_source=Callfordata&utm_medium=alert&utm_campaign=Callforspeaker",
+      "description": "Every year we welcome hundreds of world class speakers to present on a global stage at SQLBits. If you\u2019d like to join them, you\u2019re in the right place. Details of our 2027 Speaker Guidance can be found below, with a supporting 2027 Speaker Guidance document listing every detail you could possibly wish for (and some you didn\u2019t)  here.",
+      "tags": [
+        "web",
+        "data",
+        "education",
+        "database",
+        "leadership",
+        "devops",
+        "security",
+        "open-source",
+        "europe",
+        "conference",
+        "ai"
+      ],
+      "deadline": "",
+      "event_date": "2027-06-30",
+      "location": "Excel London",
+      "is_online": false,
+      "travel_sponsorship": "yes",
+      "event_type": "conference",
+      "discovered_at": "2026-12-08T17:48:32.561018+00:00",
+      "status": "open",
+      "themes": [
+        {
+          "theme": "open-source",
+          "confidence": 1.0
+        },
+        {
+          "theme": "leadership",
+          "confidence": 1.0
+        },
+        {
+          "theme": "education",
+          "confidence": 1.0
+        },
+        {
+          "theme": "ai",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "data",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "database",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "devops",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "security",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "web",
+          "confidence": 0.3333333333333333
+        }
+      ],
+      "categories": [
+        "exploring the latest developments",
+        "and interests",
+        "they\u2019re interested in",
+        "the data foundations ai depends on",
+        "covering the agents changing how we build",
+        "class speakers at sqlbits and share your expertise with a g",
+        "world data environments",
+        "helps us build a balanced agenda",
+        "session types",
+        "and how leaders adopt ai responsibly"
+      ],
+      "speaker_perks": {
+        "hotel": true,
+        "ticket": true,
+        "honorarium": true
+      },
+      "submission_fields": [
+        "title",
+        "abstract",
+        "session type",
+        "experience level",
+        "topic",
+        "track",
+        "social media"
+      ],
+      "enriched_at": "2026-12-08T17:48:35.639721+00:00",
+      "match_scores": {
+        "composite_score": 0.254,
+        "tag_relevance": 0.331,
+        "talk_match_score": 0.078,
+        "urgency_score": 0.1,
+        "format_score": 0.5,
+        "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
+        "suggested_talk_level": "beginner",
+        "priority": "low",
+        "travel_sponsorship": "yes"
+      }
+    },
+    {
+      "id": "ef90dbd22159a888",
+      "source": "callfordataspeakers",
+      "title": "Scenic City Summit",
+      "url": "https://sessionize.com/SCS2027",
+      "cfp_url": "https://sessionize.com/SCS2027",
+      "description": "Two day conference of sessions with data and other types of sessions.",
+      "tags": [
+        "cloud",
+        "web",
+        "north america",
+        "python",
+        "data",
+        "education",
+        "database",
+        "iot",
+        "testing",
+        "leadership",
+        "mobile",
+        "devops",
+        "security",
+        "open-source",
+        "conference",
+        "ai"
+      ],
+      "deadline": "2027-01-06",
+      "event_date": "2027-07-22",
+      "location": "Chattanooga, Tennessee, United States",
+      "is_online": false,
+      "travel_sponsorship": "yes",
+      "event_type": "conference",
+      "discovered_at": "2026-12-08T17:48:32.561046+00:00",
+      "status": "open",
+      "themes": [
+        {
+          "theme": "ai",
+          "confidence": 1.0
+        },
+        {
+          "theme": "cloud",
+          "confidence": 1.0
+        },
+        {
+          "theme": "devops",
+          "confidence": 1.0
+        },
+        {
+          "theme": "web",
+          "confidence": 1.0
+        },
+        {
+          "theme": "open-source",
+          "confidence": 1.0
+        },
+        {
+          "theme": "leadership",
+          "confidence": 1.0
+        },
+        {
+          "theme": "education",
+          "confidence": 1.0
+        },
+        {
+          "theme": "data",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "database",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "security",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "python",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "mobile",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "iot",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "testing",
+          "confidence": 0.3333333333333333
+        }
+      ],
+      "categories": [
+        "terraform",
+        "cloud",
+        "llms",
+        "range from software development",
+        "bicep) cloud platforms (azure",
+        "analytics & bi devops",
+        "ansible",
+        "security",
+        "ai & machine learning (generative ai",
+        "ai and data to automation",
+        "gcp) containers & kubernetes data engineering",
+        "careers & commun",
+        "choose the category that best fits your talk",
+        "cd & testing leadership",
+        "when you submit"
+      ],
+      "speaker_perks": {
+        "travel": true
+      },
+      "submission_fields": [
+        "title",
+        "description",
+        "bio",
+        "takeaway",
+        "key takeaways",
+        "experience level",
+        "topic",
+        "category",
+        "track"
+      ],
+      "enriched_at": "2026-12-08T17:48:36.184546+00:00",
+      "match_scores": {
+        "composite_score": 0.416,
+        "tag_relevance": 0.52,
+        "talk_match_score": 0.078,
+        "urgency_score": 0.6,
+        "format_score": 0.6,
+        "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
+        "suggested_talk_level": "beginner",
+        "priority": "medium",
+        "travel_sponsorship": "yes"
       }
     }
   ]

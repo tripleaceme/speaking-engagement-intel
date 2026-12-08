@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-07T18:42:28.048255+00:00",
+  "generated_at": "2026-12-08T17:48:36.350711+00:00",
   "speaker": {
     "name": "Ayoade Adegbite",
     "title": "Senior Analytics Engineer | Open Source Creator | Data Analytics Instructor",
     "tagline": "Building scalable analytics infrastructure and teaching teams to do the same"
   },
   "summary": {
-    "total_cfps_discovered": 162,
-    "open_cfps": 71,
+    "total_cfps_discovered": 164,
+    "open_cfps": 73,
     "expired_cfps": 91,
-    "total_applications": 139,
-    "drafts": 48,
+    "total_applications": 141,
+    "drafts": 50,
     "submitted": 0,
     "accepted": 0,
     "rejected": 0,
@@ -18,9 +18,9 @@
     "expired_apps": 91,
     "acceptance_rate": 0.0,
     "high_priority_cfps": 0,
-    "last_crawled": "2026-12-07T18:42:26.601069+00:00",
+    "last_crawled": "2026-12-08T17:48:33.353280+00:00",
     "sources_checked": 9,
-    "travel_yes": 3,
+    "travel_yes": 5,
     "travel_partial": 3,
     "travel_unknown": 65
   },
@@ -95,13 +95,13 @@
       "accepted": 0,
       "rejected": 0,
       "pending": 0,
-      "draft": 3
+      "draft": 5
     }
   ],
   "source_breakdown": [
     {
       "source": "callfordataspeakers",
-      "count": 88
+      "count": 90
     },
     {
       "source": "confs.tech",
@@ -122,53 +122,53 @@
   ],
   "priority_breakdown": {
     "high": 0,
-    "medium": 1,
-    "low": 70
+    "medium": 2,
+    "low": 71
   },
   "tag_cloud": [
     {
       "tag": "ai",
-      "count": 69
+      "count": 71
     },
     {
       "tag": "web",
-      "count": 63
+      "count": 65
     },
     {
       "tag": "data",
-      "count": 55
+      "count": 57
     },
     {
       "tag": "open-source",
-      "count": 53
+      "count": 55
     },
     {
       "tag": "database",
-      "count": 47
-    },
-    {
-      "tag": "cloud",
-      "count": 42
+      "count": 49
     },
     {
       "tag": "leadership",
-      "count": 42
+      "count": 44
+    },
+    {
+      "tag": "cloud",
+      "count": 43
     },
     {
       "tag": "education",
-      "count": 34
+      "count": 36
     },
     {
       "tag": "conference",
-      "count": 33
+      "count": 35
     },
     {
       "tag": "security",
-      "count": 31
+      "count": 33
     },
     {
       "tag": "devops",
-      "count": 31
+      "count": 33
     },
     {
       "tag": "call-for-papers",
@@ -188,18 +188,22 @@
     },
     {
       "tag": "europe",
-      "count": 14
+      "count": 15
     },
     {
       "tag": "testing",
-      "count": 13
+      "count": 14
     },
     {
       "tag": "north america",
-      "count": 11
+      "count": 12
     },
     {
       "tag": "blockchain",
+      "count": 10
+    },
+    {
+      "tag": "mobile",
       "count": 10
     },
     {
@@ -211,16 +215,12 @@
       "count": 9
     },
     {
-      "tag": "mobile",
-      "count": 9
+      "tag": "python",
+      "count": 8
     },
     {
       "tag": "cloudflare-workers",
       "count": 8
-    },
-    {
-      "tag": "python",
-      "count": 7
     },
     {
       "tag": "speaker-management",
@@ -248,6 +248,31 @@
     }
   ],
   "top_matches": [
+    {
+      "id": "ef90dbd22159a888",
+      "title": "Scenic City Summit",
+      "source": "callfordataspeakers",
+      "url": "https://sessionize.com/SCS2027",
+      "deadline": "2027-01-06",
+      "event_date": "2027-07-22",
+      "location": "Chattanooga, Tennessee, United States",
+      "is_online": false,
+      "tags": [
+        "cloud",
+        "web",
+        "north america",
+        "python",
+        "data"
+      ],
+      "score": 0.416,
+      "priority": "medium",
+      "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
+      "tag_relevance": 0.52,
+      "talk_match": 0.078,
+      "urgency": 0.6,
+      "travel_sponsorship": "yes",
+      "event_type": "conference"
+    },
     {
       "id": "61ea5f6609c37d27",
       "title": "Triangle Area SQL Server User Group (TriPASS) 2027",
@@ -722,31 +747,6 @@
       "urgency": 0.2,
       "travel_sponsorship": "unknown",
       "event_type": "usergroup"
-    },
-    {
-      "id": "94b2da80e45d1968",
-      "title": "SteveMLC/lectern",
-      "source": "github",
-      "url": "https://github.com/SteveMLC/lectern",
-      "deadline": "",
-      "event_date": "",
-      "location": "",
-      "is_online": true,
-      "tags": [
-        "open-source",
-        "event-management",
-        "hono",
-        "ai",
-        "education"
-      ],
-      "score": 0.306,
-      "priority": "low",
-      "suggested_talk": "The Modern Data Stack on a Budget: Replacing $3K/month Tools with Open Source",
-      "tag_relevance": 0.341,
-      "talk_match": 0.04,
-      "urgency": 0.1,
-      "travel_sponsorship": "unknown",
-      "event_type": ""
     }
   ],
   "applications": [
@@ -1389,6 +1389,26 @@
       "match_reason": "Conference themes align with 'data' (score: 9.0)",
       "is_online": false,
       "event_location": "Utrecht, The Netherlands"
+    },
+    {
+      "id": "0eb6447a4c03f5e0",
+      "cfp_title": "Scenic City Summit",
+      "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
+      "cfp_source": "callfordataspeakers",
+      "cfp_url": "https://sessionize.com/SCS2027",
+      "deadline": "2027-01-06",
+      "event_date": "2027-07-22",
+      "status": "draft",
+      "score": 0.416,
+      "priority": "medium",
+      "created_at": "2026-12-08T17:48:36.306512+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": "",
+      "travel_sponsorship": "yes",
+      "match_reason": "Conference themes align with 'ai' (score: 17.0)",
+      "is_online": false,
+      "event_location": "Chattanooga, Tennessee, United States"
     },
     {
       "id": "303bb3c2fc19aa9d",
@@ -3391,6 +3411,26 @@
       "event_location": "Zagreb, Croatia"
     },
     {
+      "id": "48a57994720726d4",
+      "cfp_title": "SQLBits 2027",
+      "talk_title": "Building Trust in Data: Documentation Automation & Quality Engineering at Scale",
+      "cfp_source": "callfordataspeakers",
+      "cfp_url": "https://sqlbits.com/speak/?utm_source=Callfordata&utm_medium=alert&utm_campaign=Callforspeaker",
+      "deadline": "",
+      "event_date": "2027-06-30",
+      "status": "draft",
+      "score": 0.254,
+      "priority": "low",
+      "created_at": "2026-12-08T17:48:36.306367+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": "",
+      "travel_sponsorship": "yes",
+      "match_reason": "Conference themes align with 'data' (score: 12.8)",
+      "is_online": false,
+      "event_location": "Excel London"
+    },
+    {
       "id": "97b4ca9456e00801",
       "cfp_title": "RRaphaell/vibeboard",
       "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
@@ -3534,7 +3574,7 @@
   "talk_performance": [
     {
       "title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
-      "applications": 49,
+      "applications": 50,
       "accepted": 0,
       "rejected": 0,
       "pending": 0,
@@ -3542,7 +3582,7 @@
     },
     {
       "title": "Building Trust in Data: Documentation Automation & Quality Engineering at Scale",
-      "applications": 31,
+      "applications": 32,
       "accepted": 0,
       "rejected": 0,
       "pending": 0,
@@ -3642,6 +3682,15 @@
       "location": "162 East Bridge St, Homestead, PA 15120"
     },
     {
+      "title": "Scenic City Summit",
+      "deadline": "2027-01-06",
+      "source": "callfordataspeakers",
+      "score": 0.416,
+      "url": "https://sessionize.com/SCS2027",
+      "travel_sponsorship": "yes",
+      "location": "Chattanooga, Tennessee, United States"
+    },
+    {
       "title": "New Stars of Data #11",
       "deadline": "2027-01-10",
       "source": "callfordataspeakers",
@@ -3694,15 +3743,6 @@
       "url": "https://sessionize.com/dodjax2027",
       "travel_sponsorship": "unknown",
       "location": "Davis College of Business & Technology, Jacksonville University"
-    },
-    {
-      "title": "Day of Data Jacksonville 2027",
-      "deadline": "2027-04-01",
-      "source": "callfordataspeakers",
-      "score": 0.22,
-      "url": "https://sessionize.com/dayofdatajax",
-      "travel_sponsorship": "unknown",
-      "location": "Jacksonville, Florida, United States"
     }
   ]
 }
