@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "last_updated": "2026-12-08T17:48:36.308721+00:00",
-    "total_applications": 141,
+    "last_updated": "2026-12-09T20:08:19.029553+00:00",
+    "total_applications": 142,
     "total_accepted": 0,
     "total_rejected": 0,
     "total_pending": 0,
-    "total_drafts": 50,
+    "total_drafts": 51,
     "total_expired": 91,
     "total_withdrawn": 0,
     "acceptance_rate": 0.0,
     "status_breakdown": {
       "expired": 91,
-      "draft": 50
+      "draft": 51
     },
     "unique_talk_titles": 6
   },
@@ -4934,6 +4934,80 @@
       ],
       "created_at": "2026-08-18T06:44:07.104013+00:00",
       "updated_at": "2026-08-18T06:44:07.104015+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": ""
+    },
+    {
+      "id": "a1d626e7122de94a",
+      "cfp_id": "4bd263881b93140f",
+      "cfp_title": "San Diego Data and AI User Group",
+      "cfp_url": "https://sessionize.com/san-diego-data-and-ai-user-group",
+      "cfp_source": "callfordataspeakers",
+      "cfp_deadline": "2027-11-02",
+      "event_date": "2027-01-21",
+      "event_location": "Virtual",
+      "is_online": true,
+      "talk_title": "Democratizing Data Education: Training 900+ Analysts Across 7 Countries",
+      "talk_abstract": "How do you teach analytics engineering to students with unreliable internet and no Snowflake credits? As founder of Behind The Data Academy and mentor to 900+ students across 7 countries, I've built curriculum around free tools \u2014 dbt, PostgreSQL, Python, Tableau \u2014 that produces job-ready analysts. This talk shares frameworks for designing hands-on data education that works in resource-constrained environments, plus hard-won lessons on what actually helps students land their first data roles.",
+      "talk_tags": [
+        "education",
+        "data-literacy",
+        "community",
+        "diversity",
+        "edtech"
+      ],
+      "talk_level": "beginner",
+      "match_reason": "Conference themes align with 'education' (score: 5.0)",
+      "conference_themes": [
+        "ai",
+        "web",
+        "database",
+        "open-source",
+        "education"
+      ],
+      "conference_categories": [],
+      "travel_sponsorship": "unknown",
+      "speaker_perks": {},
+      "proposal": {
+        "talk_title": "Democratizing Data Education: Training 900+ Analysts Across 7 Countries",
+        "abstract": "How do you teach analytics engineering to students with unreliable internet and no Snowflake credits? As founder of Behind The Data Academy and mentor to 900+ students across 7 countries, I've built curriculum around free tools \u2014 dbt, PostgreSQL, Python, Tableau \u2014 that produces job-ready analysts. This talk shares frameworks for designing hands-on data education that works in resource-constrained environments, plus hard-won lessons on what actually helps students land their first data roles.",
+        "speaker_name": "Ayoade Adegbite",
+        "speaker_bio": "Senior Analytics Engineer and open-source creator with 5 published dbt packages on dbt Hub. I design scalable analytics infrastructure using dbt, Snowflake, BigQuery, and Airflow, and train data teams across Africa and globally through Behind The Data Academy. Tableau and Airflow certified.",
+        "speaker_email": "ayoadeadegbitee@gmail.com",
+        "speaker_website": "https://ayoadeabel.tech/",
+        "speaker_github": "https://github.com/tripleaceme",
+        "talk_level": "beginner",
+        "talk_duration": 30,
+        "tags": [
+          "education",
+          "data-literacy",
+          "community",
+          "diversity",
+          "edtech"
+        ]
+      },
+      "match_scores": {
+        "composite_score": 0.38,
+        "tag_relevance": 0.515,
+        "talk_match_score": 0.098,
+        "urgency_score": 0.2,
+        "format_score": 0.7,
+        "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
+        "suggested_talk_level": "beginner",
+        "priority": "low",
+        "travel_sponsorship": "unknown"
+      },
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "timestamp": "2026-12-09T20:08:19.026857+00:00",
+          "note": "Auto-generated \u2014 Conference themes align with 'education' (score: 5.0)"
+        }
+      ],
+      "created_at": "2026-12-09T20:08:19.026873+00:00",
+      "updated_at": "2026-12-09T20:08:19.026876+00:00",
       "submitted_at": null,
       "response_at": null,
       "notes": ""

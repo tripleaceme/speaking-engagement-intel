@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "last_crawled": "2026-12-08T17:48:33.353280+00:00",
-    "total_cfps": 164,
-    "open_cfps": 73,
+    "last_crawled": "2026-12-09T20:08:17.609903+00:00",
+    "total_cfps": 165,
+    "open_cfps": 74,
     "sources_checked": 9,
-    "new_this_run": 2,
+    "new_this_run": 1,
     "expired_this_run": 0,
-    "travel_sponsorship_yes": 3,
+    "travel_sponsorship_yes": 5,
     "travel_sponsorship_partial": 3,
-    "last_scored": "2026-12-08T17:48:36.255911+00:00",
+    "last_scored": "2026-12-09T20:08:18.960485+00:00",
     "high_priority": 0,
     "medium_priority": 2,
-    "above_threshold": 50
+    "above_threshold": 51
   },
   "cfps": [
     {
@@ -11412,6 +11412,68 @@
         "suggested_talk_level": "beginner",
         "priority": "medium",
         "travel_sponsorship": "yes"
+      }
+    },
+    {
+      "id": "4bd263881b93140f",
+      "source": "callfordataspeakers",
+      "title": "San Diego Data and AI User Group",
+      "url": "https://sessionize.com/san-diego-data-and-ai-user-group",
+      "cfp_url": "https://sessionize.com/san-diego-data-and-ai-user-group",
+      "description": "San Diego Data and AI User Group: Call for Speakers @ Sessionize. com/sdsqlug/ \r\n                             \r\n                         \r\n                     \r\n                 \r\n                     \r\n                         \r\n                         We are a group dedicated to providing our community with education on Data and AI data technologies. Any topic related to data, AI, and SQL query languages is welcome.",
+      "tags": [
+        "data",
+        "ai",
+        "web",
+        "usergroup",
+        "database",
+        "education",
+        "open-source"
+      ],
+      "deadline": "2027-11-02",
+      "event_date": "2027-01-21",
+      "location": "Virtual",
+      "is_online": true,
+      "travel_sponsorship": "unknown",
+      "event_type": "usergroup",
+      "discovered_at": "2026-12-09T20:08:17.025330+00:00",
+      "status": "open",
+      "themes": [
+        {
+          "theme": "ai",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "web",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "database",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "open-source",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "education",
+          "confidence": 0.3333333333333333
+        }
+      ],
+      "submission_fields": [
+        "topic"
+      ],
+      "enriched_at": "2026-12-09T20:08:18.868632+00:00",
+      "match_scores": {
+        "composite_score": 0.38,
+        "tag_relevance": 0.515,
+        "talk_match_score": 0.098,
+        "urgency_score": 0.2,
+        "format_score": 0.7,
+        "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
+        "suggested_talk_level": "beginner",
+        "priority": "low",
+        "travel_sponsorship": "unknown"
       }
     }
   ]

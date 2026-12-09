@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-08T17:48:36.350711+00:00",
+  "generated_at": "2026-12-09T20:08:19.089942+00:00",
   "speaker": {
     "name": "Ayoade Adegbite",
     "title": "Senior Analytics Engineer | Open Source Creator | Data Analytics Instructor",
     "tagline": "Building scalable analytics infrastructure and teaching teams to do the same"
   },
   "summary": {
-    "total_cfps_discovered": 164,
-    "open_cfps": 73,
+    "total_cfps_discovered": 165,
+    "open_cfps": 74,
     "expired_cfps": 91,
-    "total_applications": 141,
-    "drafts": 50,
+    "total_applications": 142,
+    "drafts": 51,
     "submitted": 0,
     "accepted": 0,
     "rejected": 0,
@@ -18,11 +18,11 @@
     "expired_apps": 91,
     "acceptance_rate": 0.0,
     "high_priority_cfps": 0,
-    "last_crawled": "2026-12-08T17:48:33.353280+00:00",
+    "last_crawled": "2026-12-09T20:08:17.609903+00:00",
     "sources_checked": 9,
     "travel_yes": 5,
     "travel_partial": 3,
-    "travel_unknown": 65
+    "travel_unknown": 66
   },
   "timeline": [
     {
@@ -95,13 +95,13 @@
       "accepted": 0,
       "rejected": 0,
       "pending": 0,
-      "draft": 5
+      "draft": 6
     }
   ],
   "source_breakdown": [
     {
       "source": "callfordataspeakers",
-      "count": 90
+      "count": 91
     },
     {
       "source": "confs.tech",
@@ -123,28 +123,28 @@
   "priority_breakdown": {
     "high": 0,
     "medium": 2,
-    "low": 71
+    "low": 72
   },
   "tag_cloud": [
     {
       "tag": "ai",
-      "count": 71
+      "count": 72
     },
     {
       "tag": "web",
-      "count": 65
+      "count": 66
     },
     {
       "tag": "data",
-      "count": 57
+      "count": 58
     },
     {
       "tag": "open-source",
-      "count": 55
+      "count": 56
     },
     {
       "tag": "database",
-      "count": 49
+      "count": 50
     },
     {
       "tag": "leadership",
@@ -156,7 +156,7 @@
     },
     {
       "tag": "education",
-      "count": 36
+      "count": 37
     },
     {
       "tag": "conference",
@@ -203,15 +203,15 @@
       "count": 10
     },
     {
+      "tag": "usergroup",
+      "count": 10
+    },
+    {
       "tag": "mobile",
       "count": 10
     },
     {
       "tag": "event-management",
-      "count": 9
-    },
-    {
-      "tag": "usergroup",
       "count": 9
     },
     {
@@ -372,6 +372,31 @@
       "urgency": 0.1,
       "travel_sponsorship": "unknown",
       "event_type": "precon"
+    },
+    {
+      "id": "4bd263881b93140f",
+      "title": "San Diego Data and AI User Group",
+      "source": "callfordataspeakers",
+      "url": "https://sessionize.com/san-diego-data-and-ai-user-group",
+      "deadline": "2027-11-02",
+      "event_date": "2027-01-21",
+      "location": "Virtual",
+      "is_online": true,
+      "tags": [
+        "data",
+        "ai",
+        "web",
+        "usergroup",
+        "database"
+      ],
+      "score": 0.38,
+      "priority": "low",
+      "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
+      "tag_relevance": 0.515,
+      "talk_match": 0.098,
+      "urgency": 0.2,
+      "travel_sponsorship": "unknown",
+      "event_type": "usergroup"
     },
     {
       "id": "abc0d2a1ede8f758",
@@ -722,31 +747,6 @@
       "urgency": 0.1,
       "travel_sponsorship": "unknown",
       "event_type": ""
-    },
-    {
-      "id": "4362d7ebfbe3dc4a",
-      "title": "Capital Region Data Professionals",
-      "source": "callfordataspeakers",
-      "url": "https://sessionize.com/capital-area-sql-server-user-group",
-      "deadline": "2027-05-15",
-      "event_date": "2027-01-18",
-      "location": "Troy Web Consulting, 135 Mohawk St, Cohoes, NY 12047",
-      "is_online": false,
-      "tags": [
-        "leadership",
-        "web",
-        "open-source",
-        "database",
-        "usergroup"
-      ],
-      "score": 0.307,
-      "priority": "low",
-      "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
-      "tag_relevance": 0.331,
-      "talk_match": 0.137,
-      "urgency": 0.2,
-      "travel_sponsorship": "unknown",
-      "event_type": "usergroup"
     }
   ],
   "applications": [
@@ -1889,6 +1889,26 @@
       "match_reason": "Conference themes align with 'database' (score: 7.3)",
       "is_online": false,
       "event_location": "Atlanta, Georgia, United States"
+    },
+    {
+      "id": "a1d626e7122de94a",
+      "cfp_title": "San Diego Data and AI User Group",
+      "talk_title": "Democratizing Data Education: Training 900+ Analysts Across 7 Countries",
+      "cfp_source": "callfordataspeakers",
+      "cfp_url": "https://sessionize.com/san-diego-data-and-ai-user-group",
+      "deadline": "2027-11-02",
+      "event_date": "2027-01-21",
+      "status": "draft",
+      "score": 0.38,
+      "priority": "low",
+      "created_at": "2026-12-09T20:08:19.026873+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": "",
+      "travel_sponsorship": "unknown",
+      "match_reason": "Conference themes align with 'education' (score: 5.0)",
+      "is_online": true,
+      "event_location": "Virtual"
     },
     {
       "id": "ca1b621fe07c376e",
@@ -3598,7 +3618,7 @@
     },
     {
       "title": "Democratizing Data Education: Training 900+ Analysts Across 7 Countries",
-      "applications": 11,
+      "applications": 12,
       "accepted": 0,
       "rejected": 0,
       "pending": 0,
