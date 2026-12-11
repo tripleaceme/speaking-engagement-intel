@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:05:44.744800+00:00",
+  "generated_at": "2026-12-11T22:58:48.258176+00:00",
   "speaker": {
     "name": "Ayoade Adegbite",
     "title": "Senior Analytics Engineer | Open Source Creator | Data Analytics Instructor",
@@ -18,7 +18,7 @@
     "expired_apps": 91,
     "acceptance_rate": 0.0,
     "high_priority_cfps": 0,
-    "last_crawled": "2026-12-10T22:05:44.062832+00:00",
+    "last_crawled": "2026-12-11T22:58:47.308939+00:00",
     "sources_checked": 9,
     "travel_yes": 5,
     "travel_partial": 3,
@@ -2771,6 +2771,26 @@
       "event_location": ""
     },
     {
+      "id": "9152a08d24bf6982",
+      "cfp_title": "New Stars of Data #11",
+      "talk_title": "Scaling Data Culture: How One Analytics Engineer Can Change an Organization",
+      "cfp_source": "callfordataspeakers",
+      "cfp_url": "https://sessionize.com/new-stars-of-data-11",
+      "deadline": "2027-01-10",
+      "event_date": "2027-06-04",
+      "status": "draft",
+      "score": 0.308,
+      "priority": "low",
+      "created_at": "2026-11-11T13:43:37.365610+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": "",
+      "travel_sponsorship": "unknown",
+      "match_reason": "Conference themes align with 'leadership' (score: 5.0)",
+      "is_online": true,
+      "event_location": "Virtual"
+    },
+    {
       "id": "0f8c9893889c94b4",
       "cfp_title": "Capital Region Data Professionals",
       "talk_title": "Democratizing Data Education: Training 900+ Analysts Across 7 Countries",
@@ -3009,26 +3029,6 @@
       "match_reason": "Conference themes align with 'devops' (score: 6.5)",
       "is_online": false,
       "event_location": "Ouddorp, The Netherlands"
-    },
-    {
-      "id": "9152a08d24bf6982",
-      "cfp_title": "New Stars of Data #11",
-      "talk_title": "Scaling Data Culture: How One Analytics Engineer Can Change an Organization",
-      "cfp_source": "callfordataspeakers",
-      "cfp_url": "https://sessionize.com/new-stars-of-data-11",
-      "deadline": "2027-01-10",
-      "event_date": "2027-06-04",
-      "status": "draft",
-      "score": 0.278,
-      "priority": "low",
-      "created_at": "2026-11-11T13:43:37.365610+00:00",
-      "submitted_at": null,
-      "response_at": null,
-      "notes": "",
-      "travel_sponsorship": "unknown",
-      "match_reason": "Conference themes align with 'leadership' (score: 5.0)",
-      "is_online": true,
-      "event_location": "Virtual"
     },
     {
       "id": "2be9e1bafde142b6",
@@ -3714,7 +3714,7 @@
       "title": "New Stars of Data #11",
       "deadline": "2027-01-10",
       "source": "callfordataspeakers",
-      "score": 0.278,
+      "score": 0.308,
       "url": "https://sessionize.com/new-stars-of-data-11",
       "travel_sponsorship": "unknown",
       "location": "Virtual"
