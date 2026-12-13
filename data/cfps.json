@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "last_crawled": "2026-12-12T21:43:44.919303+00:00",
-    "total_cfps": 165,
-    "open_cfps": 74,
+    "last_crawled": "2026-12-13T21:00:27.533301+00:00",
+    "total_cfps": 167,
+    "open_cfps": 76,
     "sources_checked": 9,
-    "new_this_run": 0,
+    "new_this_run": 2,
     "expired_this_run": 0,
     "travel_sponsorship_yes": 5,
     "travel_sponsorship_partial": 3,
-    "last_scored": "2026-12-12T21:43:45.344517+00:00",
+    "last_scored": "2026-12-13T21:00:29.054286+00:00",
     "high_priority": 0,
     "medium_priority": 2,
-    "above_threshold": 51
+    "above_threshold": 53
   },
   "cfps": [
     {
@@ -11471,6 +11471,208 @@
         "urgency_score": 0.2,
         "format_score": 0.7,
         "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
+        "suggested_talk_level": "beginner",
+        "priority": "low",
+        "travel_sponsorship": "unknown"
+      }
+    },
+    {
+      "id": "7e77149583ae77e7",
+      "source": "github",
+      "title": "sreday/cfp.ninja",
+      "url": "https://github.com/sreday/cfp.ninja",
+      "cfp_url": "https://github.com/sreday/cfp.ninja",
+      "description": "cfp.ninja is the one place to submit a talk to Conf42, SREday, LLMday and PLATFORMday. Open source call for papers server + CLI.",
+      "tags": [
+        "ai",
+        "leadership",
+        "conf42",
+        "conference",
+        "security",
+        "devops",
+        "platformday",
+        "testing",
+        "cfp",
+        "call-for-papers",
+        "sreday",
+        "web",
+        "go",
+        "cloud",
+        "database",
+        "llmday",
+        "open-source",
+        "speakers",
+        "education"
+      ],
+      "deadline": "",
+      "event_date": "",
+      "location": "",
+      "is_online": true,
+      "travel_sponsorship": "unknown",
+      "event_type": "",
+      "discovered_at": "2026-12-13T21:00:25.711237+00:00",
+      "status": "open",
+      "themes": [
+        {
+          "theme": "ai",
+          "confidence": 1.0
+        },
+        {
+          "theme": "devops",
+          "confidence": 1.0
+        },
+        {
+          "theme": "web",
+          "confidence": 1.0
+        },
+        {
+          "theme": "database",
+          "confidence": 1.0
+        },
+        {
+          "theme": "open-source",
+          "confidence": 1.0
+        },
+        {
+          "theme": "cloud",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "security",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "leadership",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "education",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "testing",
+          "confidence": 0.3333333333333333
+        }
+      ],
+      "categories": [
+        "call",
+        "papers cfp conf42 conference go llmday open"
+      ],
+      "submission_fields": [
+        "title",
+        "description",
+        "duration",
+        "topic"
+      ],
+      "enriched_at": "2026-12-13T21:00:28.816668+00:00",
+      "match_scores": {
+        "composite_score": 0.358,
+        "tag_relevance": 0.512,
+        "talk_match_score": 0.08,
+        "urgency_score": 0.1,
+        "format_score": 0.7,
+        "suggested_talk": "The Modern Data Stack on a Budget: Replacing $3K/month Tools with Open Source",
+        "suggested_talk_level": "beginner",
+        "priority": "low",
+        "travel_sponsorship": "unknown"
+      }
+    },
+    {
+      "id": "a767817924d8b91f",
+      "source": "opensource",
+      "title": "sreday/cfp.ninja",
+      "url": "https://github.com/sreday/cfp.ninja",
+      "cfp_url": "https://github.com/sreday/cfp.ninja",
+      "description": "cfp.ninja is the one place to submit a talk to Conf42, SREday, LLMday and PLATFORMday. Open source call for papers server + CLI.",
+      "tags": [
+        "ai",
+        "leadership",
+        "conf42",
+        "conference",
+        "security",
+        "devops",
+        "platformday",
+        "testing",
+        "cfp",
+        "call-for-papers",
+        "sreday",
+        "web",
+        "go",
+        "cloud",
+        "database",
+        "llmday",
+        "open-source",
+        "speakers",
+        "education"
+      ],
+      "deadline": "",
+      "event_date": "",
+      "location": "",
+      "is_online": true,
+      "travel_sponsorship": "unknown",
+      "event_type": "",
+      "discovered_at": "2026-12-13T21:00:27.532994+00:00",
+      "status": "open",
+      "themes": [
+        {
+          "theme": "ai",
+          "confidence": 1.0
+        },
+        {
+          "theme": "devops",
+          "confidence": 1.0
+        },
+        {
+          "theme": "web",
+          "confidence": 1.0
+        },
+        {
+          "theme": "database",
+          "confidence": 1.0
+        },
+        {
+          "theme": "open-source",
+          "confidence": 1.0
+        },
+        {
+          "theme": "cloud",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "security",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "leadership",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "education",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "testing",
+          "confidence": 0.3333333333333333
+        }
+      ],
+      "categories": [
+        "call",
+        "papers cfp conf42 conference go llmday open"
+      ],
+      "submission_fields": [
+        "title",
+        "description",
+        "duration",
+        "topic"
+      ],
+      "enriched_at": "2026-12-13T21:00:28.981989+00:00",
+      "match_scores": {
+        "composite_score": 0.358,
+        "tag_relevance": 0.512,
+        "talk_match_score": 0.08,
+        "urgency_score": 0.1,
+        "format_score": 0.7,
+        "suggested_talk": "The Modern Data Stack on a Budget: Replacing $3K/month Tools with Open Source",
         "suggested_talk_level": "beginner",
         "priority": "low",
         "travel_sponsorship": "unknown"

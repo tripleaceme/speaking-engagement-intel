@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-12T21:43:45.430318+00:00",
+  "generated_at": "2026-12-13T21:00:29.162196+00:00",
   "speaker": {
     "name": "Ayoade Adegbite",
     "title": "Senior Analytics Engineer | Open Source Creator | Data Analytics Instructor",
     "tagline": "Building scalable analytics infrastructure and teaching teams to do the same"
   },
   "summary": {
-    "total_cfps_discovered": 165,
-    "open_cfps": 74,
+    "total_cfps_discovered": 167,
+    "open_cfps": 76,
     "expired_cfps": 91,
-    "total_applications": 142,
-    "drafts": 51,
+    "total_applications": 144,
+    "drafts": 53,
     "submitted": 0,
     "accepted": 0,
     "rejected": 0,
@@ -18,11 +18,11 @@
     "expired_apps": 91,
     "acceptance_rate": 0.0,
     "high_priority_cfps": 0,
-    "last_crawled": "2026-12-12T21:43:44.919303+00:00",
+    "last_crawled": "2026-12-13T21:00:27.533301+00:00",
     "sources_checked": 9,
     "travel_yes": 5,
     "travel_partial": 3,
-    "travel_unknown": 66
+    "travel_unknown": 68
   },
   "timeline": [
     {
@@ -95,7 +95,7 @@
       "accepted": 0,
       "rejected": 0,
       "pending": 0,
-      "draft": 6
+      "draft": 8
     }
   ],
   "source_breakdown": [
@@ -109,69 +109,73 @@
     },
     {
       "source": "github",
-      "count": 15
-    },
-    {
-      "source": "dev.to",
-      "count": 3
+      "count": 16
     },
     {
       "source": "opensource",
+      "count": 4
+    },
+    {
+      "source": "dev.to",
       "count": 3
     }
   ],
   "priority_breakdown": {
     "high": 0,
     "medium": 2,
-    "low": 72
+    "low": 74
   },
   "tag_cloud": [
     {
       "tag": "ai",
-      "count": 72
+      "count": 74
     },
     {
       "tag": "web",
-      "count": 66
+      "count": 68
+    },
+    {
+      "tag": "open-source",
+      "count": 58
     },
     {
       "tag": "data",
       "count": 58
     },
     {
-      "tag": "open-source",
-      "count": 56
-    },
-    {
       "tag": "database",
-      "count": 50
+      "count": 52
     },
     {
       "tag": "leadership",
-      "count": 44
+      "count": 46
     },
     {
       "tag": "cloud",
-      "count": 43
+      "count": 45
     },
     {
       "tag": "education",
-      "count": 37
+      "count": 39
     },
     {
       "tag": "conference",
-      "count": 35
+      "count": 37
     },
     {
       "tag": "security",
-      "count": 33
+      "count": 35
     },
     {
       "tag": "devops",
-      "count": 33
+      "count": 35
     },
     {
       "tag": "call-for-papers",
+      "count": 19
+    },
+    {
+      "tag": "cfp",
       "count": 17
     },
     {
@@ -183,16 +187,12 @@
       "count": 17
     },
     {
-      "tag": "cfp",
-      "count": 15
+      "tag": "testing",
+      "count": 16
     },
     {
       "tag": "europe",
       "count": 15
-    },
-    {
-      "tag": "testing",
-      "count": 14
     },
     {
       "tag": "north america",
@@ -449,6 +449,56 @@
       "event_type": "conference"
     },
     {
+      "id": "7e77149583ae77e7",
+      "title": "sreday/cfp.ninja",
+      "source": "github",
+      "url": "https://github.com/sreday/cfp.ninja",
+      "deadline": "",
+      "event_date": "",
+      "location": "",
+      "is_online": true,
+      "tags": [
+        "ai",
+        "leadership",
+        "conf42",
+        "conference",
+        "security"
+      ],
+      "score": 0.358,
+      "priority": "low",
+      "suggested_talk": "The Modern Data Stack on a Budget: Replacing $3K/month Tools with Open Source",
+      "tag_relevance": 0.512,
+      "talk_match": 0.08,
+      "urgency": 0.1,
+      "travel_sponsorship": "unknown",
+      "event_type": ""
+    },
+    {
+      "id": "a767817924d8b91f",
+      "title": "sreday/cfp.ninja",
+      "source": "opensource",
+      "url": "https://github.com/sreday/cfp.ninja",
+      "deadline": "",
+      "event_date": "",
+      "location": "",
+      "is_online": true,
+      "tags": [
+        "ai",
+        "leadership",
+        "conf42",
+        "conference",
+        "security"
+      ],
+      "score": 0.358,
+      "priority": "low",
+      "suggested_talk": "The Modern Data Stack on a Budget: Replacing $3K/month Tools with Open Source",
+      "tag_relevance": 0.512,
+      "talk_match": 0.08,
+      "urgency": 0.1,
+      "travel_sponsorship": "unknown",
+      "event_type": ""
+    },
+    {
       "id": "4b5b66096d50fb98",
       "title": "DataConf",
       "source": "callfordataspeakers",
@@ -694,56 +744,6 @@
       "suggested_talk": "Building Internal Analytics Tools with Streamlit and Snowflake",
       "tag_relevance": 0.354,
       "talk_match": 0.044,
-      "urgency": 0.1,
-      "travel_sponsorship": "unknown",
-      "event_type": ""
-    },
-    {
-      "id": "e2bec5eb414374f6",
-      "title": "sundou82/conference-partner-mcp",
-      "source": "github",
-      "url": "https://github.com/sundou82/conference-partner-mcp",
-      "deadline": "",
-      "event_date": "",
-      "location": "",
-      "is_online": true,
-      "tags": [
-        "mcp",
-        "python",
-        "rest-api",
-        "ccf",
-        "deadlines"
-      ],
-      "score": 0.31,
-      "priority": "low",
-      "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
-      "tag_relevance": 0.335,
-      "talk_match": 0.059,
-      "urgency": 0.1,
-      "travel_sponsorship": "unknown",
-      "event_type": ""
-    },
-    {
-      "id": "549cf74dc3ffa909",
-      "title": "sameersegal/Podium",
-      "source": "github",
-      "url": "https://github.com/sameersegal/Podium",
-      "deadline": "",
-      "event_date": "",
-      "location": "",
-      "is_online": true,
-      "tags": [
-        "open-source",
-        "event-management",
-        "ai",
-        "self-hosted",
-        "cfp"
-      ],
-      "score": 0.308,
-      "priority": "low",
-      "suggested_talk": "The Modern Data Stack on a Budget: Replacing $3K/month Tools with Open Source",
-      "tag_relevance": 0.329,
-      "talk_match": 0.06,
       "urgency": 0.1,
       "travel_sponsorship": "unknown",
       "event_type": ""
@@ -2089,6 +2089,46 @@
       "match_reason": "Conference themes align with 'cloud' (score: 6.0)",
       "is_online": true,
       "event_location": "Warsaw, Poland"
+    },
+    {
+      "id": "463a6d03ea16fb7e",
+      "cfp_title": "sreday/cfp.ninja",
+      "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
+      "cfp_source": "github",
+      "cfp_url": "https://github.com/sreday/cfp.ninja",
+      "deadline": "",
+      "event_date": "",
+      "status": "draft",
+      "score": 0.358,
+      "priority": "low",
+      "created_at": "2026-12-13T21:00:29.112969+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": "",
+      "travel_sponsorship": "unknown",
+      "match_reason": "Conference themes align with 'ai' (score: 8.0)",
+      "is_online": true,
+      "event_location": ""
+    },
+    {
+      "id": "4a807a8775780036",
+      "cfp_title": "sreday/cfp.ninja",
+      "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
+      "cfp_source": "opensource",
+      "cfp_url": "https://github.com/sreday/cfp.ninja",
+      "deadline": "",
+      "event_date": "",
+      "status": "draft",
+      "score": 0.358,
+      "priority": "low",
+      "created_at": "2026-12-13T21:00:29.113061+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": "",
+      "travel_sponsorship": "unknown",
+      "match_reason": "Conference themes align with 'ai' (score: 8.0)",
+      "is_online": true,
+      "event_location": ""
     },
     {
       "id": "d0c5b17b6549aee0",
@@ -3594,7 +3634,7 @@
   "talk_performance": [
     {
       "title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
-      "applications": 50,
+      "applications": 52,
       "accepted": 0,
       "rejected": 0,
       "pending": 0,
