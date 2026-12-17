@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:48:30.101355+00:00",
+  "generated_at": "2026-12-17T12:33:19.053764+00:00",
   "speaker": {
     "name": "Ayoade Adegbite",
     "title": "Senior Analytics Engineer | Open Source Creator | Data Analytics Instructor",
@@ -18,7 +18,7 @@
     "expired_apps": 91,
     "acceptance_rate": 0.0,
     "high_priority_cfps": 0,
-    "last_crawled": "2026-12-16T16:48:29.394327+00:00",
+    "last_crawled": "2026-12-17T12:33:18.217895+00:00",
     "sources_checked": 9,
     "travel_yes": 5,
     "travel_partial": 3,
@@ -122,8 +122,8 @@
   ],
   "priority_breakdown": {
     "high": 0,
-    "medium": 2,
-    "low": 74
+    "medium": 3,
+    "low": 73
   },
   "tag_cloud": [
     {
@@ -249,6 +249,31 @@
   ],
   "top_matches": [
     {
+      "id": "819351f5da220253",
+      "title": "SQLDay 2027",
+      "source": "callfordataspeakers",
+      "url": "https://sessionize.com/sqlday-2027",
+      "deadline": "2026-12-31",
+      "event_date": "2027-05-10",
+      "location": "Wroc\u0142aw, Poland",
+      "is_online": false,
+      "tags": [
+        "conference,precon",
+        "security",
+        "ai",
+        "education",
+        "europe"
+      ],
+      "score": 0.426,
+      "priority": "medium",
+      "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
+      "tag_relevance": 0.504,
+      "talk_match": 0.098,
+      "urgency": 0.8,
+      "travel_sponsorship": "unknown",
+      "event_type": "conference,precon"
+    },
+    {
       "id": "ef90dbd22159a888",
       "title": "Scenic City Summit",
       "source": "callfordataspeakers",
@@ -297,31 +322,6 @@
       "urgency": 0.2,
       "travel_sponsorship": "unknown",
       "event_type": "usergroup"
-    },
-    {
-      "id": "819351f5da220253",
-      "title": "SQLDay 2027",
-      "source": "callfordataspeakers",
-      "url": "https://sessionize.com/sqlday-2027",
-      "deadline": "2026-12-31",
-      "event_date": "2027-05-10",
-      "location": "Wroc\u0142aw, Poland",
-      "is_online": false,
-      "tags": [
-        "conference,precon",
-        "security",
-        "ai",
-        "education",
-        "europe"
-      ],
-      "score": 0.396,
-      "priority": "low",
-      "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
-      "tag_relevance": 0.504,
-      "talk_match": 0.098,
-      "urgency": 0.6,
-      "travel_sponsorship": "unknown",
-      "event_type": "conference,precon"
     },
     {
       "id": "d3ab0d0d22fba321",
@@ -1231,6 +1231,26 @@
       "event_location": "Brooklyn, NY, U.S.A."
     },
     {
+      "id": "a32b39d5fee7e4d9",
+      "cfp_title": "SQLDay 2027",
+      "talk_title": "Building Trust in Data: Documentation Automation & Quality Engineering at Scale",
+      "cfp_source": "callfordataspeakers",
+      "cfp_url": "https://sessionize.com/sqlday-2027",
+      "deadline": "2026-12-31",
+      "event_date": "2027-05-10",
+      "status": "draft",
+      "score": 0.426,
+      "priority": "medium",
+      "created_at": "2026-09-28T13:11:06.477770+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": "",
+      "travel_sponsorship": "unknown",
+      "match_reason": "Conference themes align with 'data' (score: 12.0)",
+      "is_online": false,
+      "event_location": "Wroc\u0142aw, Poland"
+    },
+    {
       "id": "1d763c28b583e83b",
       "cfp_title": "DevFestMN",
       "talk_title": "The Modern Data Stack on a Budget: Replacing Enterprise Tools with Open Source",
@@ -1649,26 +1669,6 @@
       "match_reason": "Conference themes align with 'data' (score: 8.3)",
       "is_online": true,
       "event_location": "Virtual"
-    },
-    {
-      "id": "a32b39d5fee7e4d9",
-      "cfp_title": "SQLDay 2027",
-      "talk_title": "Building Trust in Data: Documentation Automation & Quality Engineering at Scale",
-      "cfp_source": "callfordataspeakers",
-      "cfp_url": "https://sessionize.com/sqlday-2027",
-      "deadline": "2026-12-31",
-      "event_date": "2027-05-10",
-      "status": "draft",
-      "score": 0.396,
-      "priority": "low",
-      "created_at": "2026-09-28T13:11:06.477770+00:00",
-      "submitted_at": null,
-      "response_at": null,
-      "notes": "",
-      "travel_sponsorship": "unknown",
-      "match_reason": "Conference themes align with 'data' (score: 12.0)",
-      "is_online": false,
-      "event_location": "Wroc\u0142aw, Poland"
     },
     {
       "id": "ff7950850daa5cb0",
@@ -3031,6 +3031,26 @@
       "event_location": "Berlin, Germany"
     },
     {
+      "id": "07fe1f59e08efc65",
+      "cfp_title": "Power BI & Fabric Barcelona January 2027 (powered by InnoIT)",
+      "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
+      "cfp_source": "callfordataspeakers",
+      "cfp_url": "https://sessionize.com/power-bi-fabric-barcelona-jan-2027",
+      "deadline": "2026-12-31",
+      "event_date": "2027-01-20",
+      "status": "draft",
+      "score": 0.29,
+      "priority": "low",
+      "created_at": "2026-12-02T01:30:02.094348+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": "",
+      "travel_sponsorship": "unknown",
+      "match_reason": "Conference themes align with 'ai' (score: 4.0)",
+      "is_online": false,
+      "event_location": "InnoIT, Carrer de la Diputaci\u00f3, 280, Bajos 2\u00aa, Eixample, 08009 Barcelona"
+    },
+    {
       "id": "2ecb409645ef7bd2",
       "cfp_title": "Data Platform Next Step",
       "talk_title": "Building Trust in Data: Documentation Automation & Quality Engineering at Scale",
@@ -3349,26 +3369,6 @@
       "match_reason": "Conference themes align with 'database' (score: 5.7)",
       "is_online": false,
       "event_location": "Hyatt Regency Seattle, 808 Howell St, Seattle, WA 98101,"
-    },
-    {
-      "id": "07fe1f59e08efc65",
-      "cfp_title": "Power BI & Fabric Barcelona January 2027 (powered by InnoIT)",
-      "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
-      "cfp_source": "callfordataspeakers",
-      "cfp_url": "https://sessionize.com/power-bi-fabric-barcelona-jan-2027",
-      "deadline": "2026-12-31",
-      "event_date": "2027-01-20",
-      "status": "draft",
-      "score": 0.26,
-      "priority": "low",
-      "created_at": "2026-12-02T01:30:02.094348+00:00",
-      "submitted_at": null,
-      "response_at": null,
-      "notes": "",
-      "travel_sponsorship": "unknown",
-      "match_reason": "Conference themes align with 'ai' (score: 4.0)",
-      "is_online": false,
-      "event_location": "InnoIT, Carrer de la Diputaci\u00f3, 280, Bajos 2\u00aa, Eixample, 08009 Barcelona"
     },
     {
       "id": "7449484ef134b6d7",
@@ -3718,7 +3718,7 @@
       "title": "SQLDay 2027",
       "deadline": "2026-12-31",
       "source": "callfordataspeakers",
-      "score": 0.396,
+      "score": 0.426,
       "url": "https://sessionize.com/sqlday-2027",
       "travel_sponsorship": "unknown",
       "location": "Wroc\u0142aw, Poland"
@@ -3727,7 +3727,7 @@
       "title": "Power BI & Fabric Barcelona January 2027 (powered by InnoIT)",
       "deadline": "2026-12-31",
       "source": "callfordataspeakers",
-      "score": 0.26,
+      "score": 0.29,
       "url": "https://sessionize.com/power-bi-fabric-barcelona-jan-2027",
       "travel_sponsorship": "unknown",
       "location": "InnoIT, Carrer de la Diputaci\u00f3, 280, Bajos 2\u00aa, Eixample, 08009 Barcelona"
