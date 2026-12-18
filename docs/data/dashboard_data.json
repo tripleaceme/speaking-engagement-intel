@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:33:19.053764+00:00",
+  "generated_at": "2026-12-18T12:08:43.094507+00:00",
   "speaker": {
     "name": "Ayoade Adegbite",
     "title": "Senior Analytics Engineer | Open Source Creator | Data Analytics Instructor",
@@ -18,7 +18,7 @@
     "expired_apps": 91,
     "acceptance_rate": 0.0,
     "high_priority_cfps": 0,
-    "last_crawled": "2026-12-17T12:33:18.217895+00:00",
+    "last_crawled": "2026-12-18T12:08:42.443156+00:00",
     "sources_checked": 9,
     "travel_yes": 5,
     "travel_partial": 3,
@@ -624,6 +624,30 @@
       "event_type": "conference"
     },
     {
+      "id": "a141c13eeb46c009",
+      "title": "Pittsburgh Data UGs",
+      "source": "callfordataspeakers",
+      "url": "https://sessionize.com/pittsburgh-data-ugs-2027",
+      "deadline": "2027-01-01",
+      "event_date": "2026-11-05",
+      "location": "162 East Bridge St, Homestead, PA 15120",
+      "is_online": true,
+      "tags": [
+        "north america",
+        "usergroup",
+        "data",
+        "ai"
+      ],
+      "score": 0.334,
+      "priority": "low",
+      "suggested_talk": "From Stored Procedures to dbt: Modernizing Legacy Data Workflows",
+      "tag_relevance": 0.193,
+      "talk_match": 0.022,
+      "urgency": 0.8,
+      "travel_sponsorship": "unknown",
+      "event_type": "usergroup"
+    },
+    {
       "id": "0fe3d15f3fc2db8f",
       "title": "Sheffield (UK) Data Analytics User Group 2026-27",
       "source": "callfordataspeakers",
@@ -719,31 +743,6 @@
       "suggested_talk": "The Modern Data Stack on a Budget: Replacing $3K/month Tools with Open Source",
       "tag_relevance": 0.348,
       "talk_match": 0.06,
-      "urgency": 0.1,
-      "travel_sponsorship": "unknown",
-      "event_type": ""
-    },
-    {
-      "id": "6bf84ef1128c1e5f",
-      "title": "pretalx/pretalx",
-      "source": "github",
-      "url": "https://github.com/pretalx/pretalx",
-      "deadline": "",
-      "event_date": "",
-      "location": "",
-      "is_online": true,
-      "tags": [
-        "conference-management",
-        "django",
-        "pretalx",
-        "security",
-        "call-for-papers"
-      ],
-      "score": 0.312,
-      "priority": "low",
-      "suggested_talk": "Building Internal Analytics Tools with Streamlit and Snowflake",
-      "tag_relevance": 0.354,
-      "talk_match": 0.044,
       "urgency": 0.1,
       "travel_sponsorship": "unknown",
       "event_type": ""
@@ -2451,6 +2450,26 @@
       "event_location": "Chi\u0219in\u0103u, Moldova"
     },
     {
+      "id": "0c1fdf1f5c83d614",
+      "cfp_title": "Pittsburgh Data UGs",
+      "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
+      "cfp_source": "callfordataspeakers",
+      "cfp_url": "https://sessionize.com/pittsburgh-data-ugs-2027",
+      "deadline": "2027-01-01",
+      "event_date": "2026-11-05",
+      "status": "draft",
+      "score": 0.334,
+      "priority": "low",
+      "created_at": "2026-11-02T14:59:03.949561+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": "",
+      "travel_sponsorship": "unknown",
+      "match_reason": "Conference themes align with 'ai' (score: 4.0)",
+      "is_online": true,
+      "event_location": "162 East Bridge St, Homestead, PA 15120"
+    },
+    {
       "id": "9cbedab72f22fb65",
       "cfp_title": "FabFest 2026",
       "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
@@ -2869,26 +2888,6 @@
       "match_reason": "Conference themes align with 'ai' (score: 11.5)",
       "is_online": true,
       "event_location": ""
-    },
-    {
-      "id": "0c1fdf1f5c83d614",
-      "cfp_title": "Pittsburgh Data UGs",
-      "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
-      "cfp_source": "callfordataspeakers",
-      "cfp_url": "https://sessionize.com/pittsburgh-data-ugs-2027",
-      "deadline": "2027-01-01",
-      "event_date": "2026-11-05",
-      "status": "draft",
-      "score": 0.304,
-      "priority": "low",
-      "created_at": "2026-11-02T14:59:03.949561+00:00",
-      "submitted_at": null,
-      "response_at": null,
-      "notes": "",
-      "travel_sponsorship": "unknown",
-      "match_reason": "Conference themes align with 'ai' (score: 4.0)",
-      "is_online": true,
-      "event_location": "162 East Bridge St, Homestead, PA 15120"
     },
     {
       "id": "1e23b12ac004e96a",
@@ -3736,7 +3735,7 @@
       "title": "Pittsburgh Data UGs",
       "deadline": "2027-01-01",
       "source": "callfordataspeakers",
-      "score": 0.304,
+      "score": 0.334,
       "url": "https://sessionize.com/pittsburgh-data-ugs-2027",
       "travel_sponsorship": "unknown",
       "location": "162 East Bridge St, Homestead, PA 15120"
