@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-19T11:37:20.853648+00:00",
+  "generated_at": "2026-12-20T11:45:16.802418+00:00",
   "speaker": {
     "name": "Ayoade Adegbite",
     "title": "Senior Analytics Engineer | Open Source Creator | Data Analytics Instructor",
     "tagline": "Building scalable analytics infrastructure and teaching teams to do the same"
   },
   "summary": {
-    "total_cfps_discovered": 167,
-    "open_cfps": 76,
+    "total_cfps_discovered": 168,
+    "open_cfps": 77,
     "expired_cfps": 91,
-    "total_applications": 144,
-    "drafts": 53,
+    "total_applications": 145,
+    "drafts": 54,
     "submitted": 0,
     "accepted": 0,
     "rejected": 0,
@@ -18,11 +18,11 @@
     "expired_apps": 91,
     "acceptance_rate": 0.0,
     "high_priority_cfps": 0,
-    "last_crawled": "2026-12-19T11:37:20.041086+00:00",
+    "last_crawled": "2026-12-20T11:45:15.625976+00:00",
     "sources_checked": 9,
     "travel_yes": 5,
     "travel_partial": 3,
-    "travel_unknown": 68
+    "travel_unknown": 69
   },
   "timeline": [
     {
@@ -95,13 +95,13 @@
       "accepted": 0,
       "rejected": 0,
       "pending": 0,
-      "draft": 8
+      "draft": 9
     }
   ],
   "source_breakdown": [
     {
       "source": "callfordataspeakers",
-      "count": 91
+      "count": 92
     },
     {
       "source": "confs.tech",
@@ -123,40 +123,40 @@
   "priority_breakdown": {
     "high": 0,
     "medium": 3,
-    "low": 73
+    "low": 74
   },
   "tag_cloud": [
     {
       "tag": "ai",
-      "count": 74
+      "count": 75
     },
     {
       "tag": "web",
-      "count": 68
+      "count": 69
+    },
+    {
+      "tag": "data",
+      "count": 59
     },
     {
       "tag": "open-source",
       "count": 58
     },
     {
-      "tag": "data",
-      "count": 58
-    },
-    {
       "tag": "database",
-      "count": 52
+      "count": 53
     },
     {
       "tag": "leadership",
-      "count": 46
+      "count": 47
     },
     {
       "tag": "cloud",
-      "count": 45
+      "count": 46
     },
     {
       "tag": "education",
-      "count": 39
+      "count": 40
     },
     {
       "tag": "conference",
@@ -175,15 +175,15 @@
       "count": 19
     },
     {
-      "tag": "cfp",
-      "count": 17
-    },
-    {
       "tag": "in-person",
-      "count": 17
+      "count": 18
     },
     {
       "tag": "external",
+      "count": 18
+    },
+    {
+      "tag": "cfp",
       "count": 17
     },
     {
@@ -345,6 +345,31 @@
       "tag_relevance": 0.502,
       "talk_match": 0.118,
       "urgency": 0.2,
+      "travel_sponsorship": "unknown",
+      "event_type": "usergroup"
+    },
+    {
+      "id": "572d7d738708e54c",
+      "title": "Data Engineers in Toronto",
+      "source": "callfordataspeakers",
+      "url": "https://sessionize.com/data-engineers-in-toronto",
+      "deadline": "2027-01-19",
+      "event_date": "2026-03-09",
+      "location": "Virtual / Online",
+      "is_online": true,
+      "tags": [
+        "education",
+        "ai",
+        "open-source",
+        "usergroup",
+        "web"
+      ],
+      "score": 0.38,
+      "priority": "low",
+      "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
+      "tag_relevance": 0.361,
+      "talk_match": 0.078,
+      "urgency": 0.6,
       "travel_sponsorship": "unknown",
       "event_type": "usergroup"
     },
@@ -547,31 +572,6 @@
       "urgency": 0.1,
       "travel_sponsorship": "yes",
       "event_type": "conference"
-    },
-    {
-      "id": "572d7d738708e54c",
-      "title": "Data Engineers in Toronto",
-      "source": "callfordataspeakers",
-      "url": "https://sessionize.com/data-engineers-in-toronto",
-      "deadline": "2027-01-19",
-      "event_date": "2026-03-09",
-      "location": "Virtual / Online",
-      "is_online": true,
-      "tags": [
-        "education",
-        "ai",
-        "open-source",
-        "usergroup",
-        "web"
-      ],
-      "score": 0.35,
-      "priority": "low",
-      "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
-      "tag_relevance": 0.361,
-      "talk_match": 0.078,
-      "urgency": 0.4,
-      "travel_sponsorship": "unknown",
-      "event_type": "usergroup"
     },
     {
       "id": "850c50fff292a225",
@@ -1910,6 +1910,26 @@
       "event_location": "Virtual"
     },
     {
+      "id": "072a243546db9f10",
+      "cfp_title": "Data Engineers in Toronto",
+      "talk_title": "Democratizing Data Education: Training 900+ Analysts Across 7 Countries",
+      "cfp_source": "callfordataspeakers",
+      "cfp_url": "https://sessionize.com/data-engineers-in-toronto",
+      "deadline": "2027-01-19",
+      "event_date": "2026-03-09",
+      "status": "draft",
+      "score": 0.38,
+      "priority": "low",
+      "created_at": "2026-04-08T12:28:22.664300+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": "",
+      "travel_sponsorship": "unknown",
+      "match_reason": "Conference themes align with 'education' (score: 4.5)",
+      "is_online": true,
+      "event_location": "Virtual / Online"
+    },
+    {
       "id": "ca1b621fe07c376e",
       "cfp_title": "XtremePython Online Conference",
       "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
@@ -2228,26 +2248,6 @@
       "match_reason": "Conference themes align with 'database' (score: 6.5)",
       "is_online": false,
       "event_location": "Atlanta, Georgia, United States"
-    },
-    {
-      "id": "072a243546db9f10",
-      "cfp_title": "Data Engineers in Toronto",
-      "talk_title": "Democratizing Data Education: Training 900+ Analysts Across 7 Countries",
-      "cfp_source": "callfordataspeakers",
-      "cfp_url": "https://sessionize.com/data-engineers-in-toronto",
-      "deadline": "2027-01-19",
-      "event_date": "2026-03-09",
-      "status": "draft",
-      "score": 0.35,
-      "priority": "low",
-      "created_at": "2026-04-08T12:28:22.664300+00:00",
-      "submitted_at": null,
-      "response_at": null,
-      "notes": "",
-      "travel_sponsorship": "unknown",
-      "match_reason": "Conference themes align with 'education' (score: 4.5)",
-      "is_online": true,
-      "event_location": "Virtual / Online"
     },
     {
       "id": "0f442c5b441fc24a",
@@ -3410,6 +3410,26 @@
       "event_location": ""
     },
     {
+      "id": "da2953499747ffa2",
+      "cfp_title": "Day of Data Atlanta 2027",
+      "talk_title": "Building Trust in Data: Documentation Automation & Quality Engineering at Scale",
+      "cfp_source": "callfordataspeakers",
+      "cfp_url": "https://sessionize.com/day-of-data-atlanta-2027",
+      "deadline": "",
+      "event_date": "2027-03-13",
+      "status": "draft",
+      "score": 0.258,
+      "priority": "low",
+      "created_at": "2026-12-20T11:45:16.754023+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": "",
+      "travel_sponsorship": "unknown",
+      "match_reason": "Conference themes align with 'data' (score: 10.3)",
+      "is_online": false,
+      "event_location": "Innovation Academy, 125 Milton Avenue, Alpharetta, GA 30009,"
+    },
+    {
       "id": "2beef322688d1330",
       "cfp_title": "SQL Saturday Joinville 2026",
       "talk_title": "From Stored Procedures to dbt: Modernizing Legacy SQL Without Breaking Production",
@@ -3641,7 +3661,7 @@
     },
     {
       "title": "Building Trust in Data: Documentation Automation & Quality Engineering at Scale",
-      "applications": 32,
+      "applications": 33,
       "accepted": 0,
       "rejected": 0,
       "pending": 0,
@@ -3762,7 +3782,7 @@
       "title": "Data Engineers in Toronto",
       "deadline": "2027-01-19",
       "source": "callfordataspeakers",
-      "score": 0.35,
+      "score": 0.38,
       "url": "https://sessionize.com/data-engineers-in-toronto",
       "travel_sponsorship": "unknown",
       "location": "Virtual / Online"

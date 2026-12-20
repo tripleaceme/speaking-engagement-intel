@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "last_crawled": "2026-12-19T11:37:20.041086+00:00",
-    "total_cfps": 167,
-    "open_cfps": 76,
+    "last_crawled": "2026-12-20T11:45:15.625976+00:00",
+    "total_cfps": 168,
+    "open_cfps": 77,
     "sources_checked": 9,
-    "new_this_run": 0,
+    "new_this_run": 1,
     "expired_this_run": 0,
     "travel_sponsorship_yes": 5,
     "travel_sponsorship_partial": 3,
-    "last_scored": "2026-12-19T11:37:20.733397+00:00",
+    "last_scored": "2026-12-20T11:45:16.700134+00:00",
     "high_priority": 0,
     "medium_priority": 3,
-    "above_threshold": 53
+    "above_threshold": 54
   },
   "cfps": [
     {
@@ -2629,10 +2629,10 @@
       ],
       "enriched_at": "2026-04-08T12:27:41.465138+00:00",
       "match_scores": {
-        "composite_score": 0.35,
+        "composite_score": 0.38,
         "tag_relevance": 0.361,
         "talk_match_score": 0.078,
-        "urgency_score": 0.4,
+        "urgency_score": 0.6,
         "format_score": 0.7,
         "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
         "suggested_talk_level": "beginner",
@@ -11673,6 +11673,86 @@
         "urgency_score": 0.1,
         "format_score": 0.7,
         "suggested_talk": "The Modern Data Stack on a Budget: Replacing $3K/month Tools with Open Source",
+        "suggested_talk_level": "beginner",
+        "priority": "low",
+        "travel_sponsorship": "unknown"
+      }
+    },
+    {
+      "id": "b7a2c592dd59e945",
+      "source": "callfordataspeakers",
+      "title": "Day of Data Atlanta 2027",
+      "url": "https://sessionize.com/day-of-data-atlanta-2027",
+      "cfp_url": "https://sessionize.com/day-of-data-atlanta-2027",
+      "description": "Data external \u2014 Innovation Academy, 125 Milton Avenue, Alpharetta, GA 30009,",
+      "tags": [
+        "cloud",
+        "data",
+        "leadership",
+        "database",
+        "education",
+        "web",
+        "ai",
+        "in-person",
+        "external"
+      ],
+      "deadline": "",
+      "event_date": "2027-03-13",
+      "location": "Innovation Academy, 125 Milton Avenue, Alpharetta, GA 30009,",
+      "is_online": false,
+      "travel_sponsorship": "unknown",
+      "event_type": "external",
+      "discovered_at": "2026-12-20T11:45:14.937713+00:00",
+      "status": "open",
+      "themes": [
+        {
+          "theme": "ai",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "data",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "web",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "education",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "cloud",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "database",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "leadership",
+          "confidence": 0.3333333333333333
+        }
+      ],
+      "categories": [
+        "but are  not data professionals",
+        "for these sessions",
+        "learning about data in the real world",
+        "if you choose to submit"
+      ],
+      "submission_fields": [
+        "description",
+        "outline",
+        "track"
+      ],
+      "enriched_at": "2026-12-20T11:45:16.631659+00:00",
+      "match_scores": {
+        "composite_score": 0.258,
+        "tag_relevance": 0.358,
+        "talk_match_score": 0.059,
+        "urgency_score": 0.1,
+        "format_score": 0.5,
+        "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
         "suggested_talk_level": "beginner",
         "priority": "low",
         "travel_sponsorship": "unknown"

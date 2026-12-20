@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "last_updated": "2026-12-19T11:37:20.798429+00:00",
-    "total_applications": 144,
+    "last_updated": "2026-12-20T11:45:16.755916+00:00",
+    "total_applications": 145,
     "total_accepted": 0,
     "total_rejected": 0,
     "total_pending": 0,
-    "total_drafts": 53,
+    "total_drafts": 54,
     "total_expired": 91,
     "total_withdrawn": 0,
     "acceptance_rate": 0.0,
     "status_breakdown": {
       "expired": 91,
-      "draft": 53
+      "draft": 54
     },
     "unique_talk_titles": 6
   },
@@ -5013,6 +5013,79 @@
       "notes": ""
     },
     {
+      "id": "072a243546db9f10",
+      "cfp_id": "572d7d738708e54c",
+      "cfp_title": "Data Engineers in Toronto",
+      "cfp_url": "https://sessionize.com/data-engineers-in-toronto",
+      "cfp_source": "callfordataspeakers",
+      "cfp_deadline": "2027-01-19",
+      "event_date": "2026-03-09",
+      "event_location": "Virtual / Online",
+      "is_online": true,
+      "talk_title": "Democratizing Data Education: Training 900+ Analysts Across 7 Countries",
+      "talk_abstract": "How do you teach analytics engineering to students with unreliable internet and no Snowflake credits? As founder of Behind The Data Academy and mentor to 900+ students across 7 countries, I've built curriculum around free tools \u2014 dbt, PostgreSQL, Python, Tableau \u2014 that produces job-ready analysts. This talk shares frameworks for designing hands-on data education that works in resource-constrained environments, plus hard-won lessons on what actually helps students land their first data roles.",
+      "talk_tags": [
+        "education",
+        "data-literacy",
+        "community",
+        "diversity",
+        "edtech"
+      ],
+      "talk_level": "beginner",
+      "match_reason": "Conference themes align with 'education' (score: 4.5)",
+      "conference_themes": [
+        "web",
+        "ai",
+        "open-source",
+        "education"
+      ],
+      "conference_categories": [],
+      "travel_sponsorship": "unknown",
+      "speaker_perks": {},
+      "proposal": {
+        "talk_title": "Democratizing Data Education: Training 900+ Analysts Across 7 Countries",
+        "abstract": "How do you teach analytics engineering to students with unreliable internet and no Snowflake credits? As founder of Behind The Data Academy and mentor to 900+ students across 7 countries, I've built curriculum around free tools \u2014 dbt, PostgreSQL, Python, Tableau \u2014 that produces job-ready analysts. This talk shares frameworks for designing hands-on data education that works in resource-constrained environments, plus hard-won lessons on what actually helps students land their first data roles.",
+        "speaker_name": "Ayoade Adegbite",
+        "speaker_bio": "Senior Analytics Engineer and open-source creator with 5 published dbt packages on dbt Hub. I design scalable analytics infrastructure using dbt, Snowflake, BigQuery, and Airflow, and train data teams across Africa and globally through Behind The Data Academy. Tableau and Airflow certified.",
+        "speaker_email": "ayoadeadegbitee@gmail.com",
+        "speaker_website": "https://ayoadeabel.tech/",
+        "speaker_github": "https://github.com/tripleaceme",
+        "talk_level": "beginner",
+        "talk_duration": 30,
+        "tags": [
+          "education",
+          "data-literacy",
+          "community",
+          "diversity",
+          "edtech"
+        ]
+      },
+      "match_scores": {
+        "composite_score": 0.38,
+        "tag_relevance": 0.361,
+        "talk_match_score": 0.078,
+        "urgency_score": 0.6,
+        "format_score": 0.7,
+        "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
+        "suggested_talk_level": "beginner",
+        "priority": "low",
+        "travel_sponsorship": "unknown"
+      },
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "timestamp": "2026-04-08T12:28:22.664297+00:00",
+          "note": "Auto-generated \u2014 Conference themes align with 'education' (score: 4.5)"
+        }
+      ],
+      "created_at": "2026-04-08T12:28:22.664300+00:00",
+      "updated_at": "2026-04-08T12:28:22.664302+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": ""
+    },
+    {
       "id": "ca1b621fe07c376e",
       "cfp_id": "925345156dea5ecc",
       "cfp_title": "XtremePython Online Conference",
@@ -6323,79 +6396,6 @@
       ],
       "created_at": "2026-08-18T06:44:07.103928+00:00",
       "updated_at": "2026-08-18T06:44:07.103929+00:00",
-      "submitted_at": null,
-      "response_at": null,
-      "notes": ""
-    },
-    {
-      "id": "072a243546db9f10",
-      "cfp_id": "572d7d738708e54c",
-      "cfp_title": "Data Engineers in Toronto",
-      "cfp_url": "https://sessionize.com/data-engineers-in-toronto",
-      "cfp_source": "callfordataspeakers",
-      "cfp_deadline": "2027-01-19",
-      "event_date": "2026-03-09",
-      "event_location": "Virtual / Online",
-      "is_online": true,
-      "talk_title": "Democratizing Data Education: Training 900+ Analysts Across 7 Countries",
-      "talk_abstract": "How do you teach analytics engineering to students with unreliable internet and no Snowflake credits? As founder of Behind The Data Academy and mentor to 900+ students across 7 countries, I've built curriculum around free tools \u2014 dbt, PostgreSQL, Python, Tableau \u2014 that produces job-ready analysts. This talk shares frameworks for designing hands-on data education that works in resource-constrained environments, plus hard-won lessons on what actually helps students land their first data roles.",
-      "talk_tags": [
-        "education",
-        "data-literacy",
-        "community",
-        "diversity",
-        "edtech"
-      ],
-      "talk_level": "beginner",
-      "match_reason": "Conference themes align with 'education' (score: 4.5)",
-      "conference_themes": [
-        "web",
-        "ai",
-        "open-source",
-        "education"
-      ],
-      "conference_categories": [],
-      "travel_sponsorship": "unknown",
-      "speaker_perks": {},
-      "proposal": {
-        "talk_title": "Democratizing Data Education: Training 900+ Analysts Across 7 Countries",
-        "abstract": "How do you teach analytics engineering to students with unreliable internet and no Snowflake credits? As founder of Behind The Data Academy and mentor to 900+ students across 7 countries, I've built curriculum around free tools \u2014 dbt, PostgreSQL, Python, Tableau \u2014 that produces job-ready analysts. This talk shares frameworks for designing hands-on data education that works in resource-constrained environments, plus hard-won lessons on what actually helps students land their first data roles.",
-        "speaker_name": "Ayoade Adegbite",
-        "speaker_bio": "Senior Analytics Engineer and open-source creator with 5 published dbt packages on dbt Hub. I design scalable analytics infrastructure using dbt, Snowflake, BigQuery, and Airflow, and train data teams across Africa and globally through Behind The Data Academy. Tableau and Airflow certified.",
-        "speaker_email": "ayoadeadegbitee@gmail.com",
-        "speaker_website": "https://ayoadeabel.tech/",
-        "speaker_github": "https://github.com/tripleaceme",
-        "talk_level": "beginner",
-        "talk_duration": 30,
-        "tags": [
-          "education",
-          "data-literacy",
-          "community",
-          "diversity",
-          "edtech"
-        ]
-      },
-      "match_scores": {
-        "composite_score": 0.35,
-        "tag_relevance": 0.361,
-        "talk_match_score": 0.078,
-        "urgency_score": 0.4,
-        "format_score": 0.7,
-        "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
-        "suggested_talk_level": "beginner",
-        "priority": "low",
-        "travel_sponsorship": "unknown"
-      },
-      "status": "draft",
-      "status_history": [
-        {
-          "status": "draft",
-          "timestamp": "2026-04-08T12:28:22.664297+00:00",
-          "note": "Auto-generated \u2014 Conference themes align with 'education' (score: 4.5)"
-        }
-      ],
-      "created_at": "2026-04-08T12:28:22.664300+00:00",
-      "updated_at": "2026-04-08T12:28:22.664302+00:00",
       "submitted_at": null,
       "response_at": null,
       "notes": ""
@@ -11070,6 +11070,87 @@
       ],
       "created_at": "2026-04-08T12:28:22.663155+00:00",
       "updated_at": "2026-04-08T12:28:22.663156+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": ""
+    },
+    {
+      "id": "da2953499747ffa2",
+      "cfp_id": "b7a2c592dd59e945",
+      "cfp_title": "Day of Data Atlanta 2027",
+      "cfp_url": "https://sessionize.com/day-of-data-atlanta-2027",
+      "cfp_source": "callfordataspeakers",
+      "cfp_deadline": "",
+      "event_date": "2027-03-13",
+      "event_location": "Innovation Academy, 125 Milton Avenue, Alpharetta, GA 30009,",
+      "is_online": false,
+      "talk_title": "Building Trust in Data: Documentation Automation & Quality Engineering at Scale",
+      "talk_abstract": "Data teams ship dashboards fast but documentation and quality often lag behind. In this talk, I share how I built an AI-powered documentation pipeline that auto-generates column descriptions for dbt models (35%+ coverage increase), and a custom data quality framework that reduced quality debt by 15% across critical datasets. You'll learn practical patterns for dbt testing, automated doc generation, and building a culture of data trust \u2014 with live examples from production Snowflake and BigQuery environments.",
+      "talk_tags": [
+        "dbt",
+        "data-quality",
+        "documentation",
+        "analytics-engineering",
+        "ai"
+      ],
+      "talk_level": "intermediate",
+      "match_reason": "Conference themes align with 'data' (score: 10.3)",
+      "conference_themes": [
+        "ai",
+        "data",
+        "web",
+        "education",
+        "cloud",
+        "database",
+        "leadership"
+      ],
+      "conference_categories": [
+        "but are  not data professionals",
+        "for these sessions",
+        "learning about data in the real world",
+        "if you choose to submit"
+      ],
+      "travel_sponsorship": "unknown",
+      "speaker_perks": {},
+      "proposal": {
+        "talk_title": "Building Trust in Data: Documentation Automation & Quality Engineering at Scale",
+        "abstract": "Data teams ship dashboards fast but documentation and quality often lag behind. In this talk, I share how I built an AI-powered documentation pipeline that auto-generates column descriptions for dbt models (35%+ coverage increase), and a custom data quality framework that reduced quality debt by 15% across critical datasets. You'll learn practical patterns for dbt testing, automated doc generation, and building a culture of data trust \u2014 with live examples from production Snowflake and BigQuery environments.",
+        "speaker_name": "Ayoade Adegbite",
+        "speaker_bio": "Senior Analytics Engineer and open-source creator with 5 published dbt packages on dbt Hub. I design scalable analytics infrastructure using dbt, Snowflake, BigQuery, and Airflow, and train data teams across Africa and globally through Behind The Data Academy. Tableau and Airflow certified.",
+        "speaker_email": "ayoadeadegbitee@gmail.com",
+        "speaker_website": "https://ayoadeabel.tech/",
+        "speaker_github": "https://github.com/tripleaceme",
+        "talk_level": "intermediate",
+        "talk_duration": 30,
+        "tags": [
+          "dbt",
+          "data-quality",
+          "documentation",
+          "analytics-engineering",
+          "ai"
+        ]
+      },
+      "match_scores": {
+        "composite_score": 0.258,
+        "tag_relevance": 0.358,
+        "talk_match_score": 0.059,
+        "urgency_score": 0.1,
+        "format_score": 0.5,
+        "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
+        "suggested_talk_level": "beginner",
+        "priority": "low",
+        "travel_sponsorship": "unknown"
+      },
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "timestamp": "2026-12-20T11:45:16.754009+00:00",
+          "note": "Auto-generated \u2014 Conference themes align with 'data' (score: 10.3)"
+        }
+      ],
+      "created_at": "2026-12-20T11:45:16.754023+00:00",
+      "updated_at": "2026-12-20T11:45:16.754025+00:00",
       "submitted_at": null,
       "response_at": null,
       "notes": ""
