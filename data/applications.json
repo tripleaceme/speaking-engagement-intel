@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-22T13:38:33.643645+00:00",
+    "last_updated": "2026-12-23T13:15:52.884914+00:00",
     "total_applications": 145,
     "total_accepted": 0,
     "total_rejected": 0,
@@ -1290,6 +1290,107 @@
       ],
       "created_at": "2026-04-08T12:28:22.664221+00:00",
       "updated_at": "2026-11-21T14:21:31.837736+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": ""
+    },
+    {
+      "id": "0eb6447a4c03f5e0",
+      "cfp_id": "ef90dbd22159a888",
+      "cfp_title": "Scenic City Summit",
+      "cfp_url": "https://sessionize.com/SCS2027",
+      "cfp_source": "callfordataspeakers",
+      "cfp_deadline": "2027-01-06",
+      "event_date": "2027-07-22",
+      "event_location": "Chattanooga, Tennessee, United States",
+      "is_online": false,
+      "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
+      "talk_abstract": "Most organizations want to adopt AI but struggle with the foundation: trustworthy, well-documented data. I'll show how I integrated LLMs into the analytics engineering workflow to auto-generate documentation, detect anomalies, and enforce governance rules \u2014 all within dbt and the modern data stack. This isn't AI hype \u2014 it's practical automation that increased documentation coverage by 35% and saved $3K/month in tooling costs. Attendees will leave with a playbook for adding AI to their own data workflows.",
+      "talk_tags": [
+        "ai",
+        "llm",
+        "data-governance",
+        "dbt",
+        "automation"
+      ],
+      "talk_level": "intermediate",
+      "match_reason": "Conference themes align with 'ai' (score: 17.0)",
+      "conference_themes": [
+        "ai",
+        "cloud",
+        "devops",
+        "web",
+        "open-source",
+        "leadership",
+        "education",
+        "data",
+        "database",
+        "security",
+        "python",
+        "mobile",
+        "iot",
+        "testing"
+      ],
+      "conference_categories": [
+        "terraform",
+        "cloud",
+        "llms",
+        "range from software development",
+        "bicep) cloud platforms (azure",
+        "analytics & bi devops",
+        "ansible",
+        "security",
+        "ai & machine learning (generative ai",
+        "ai and data to automation",
+        "gcp) containers & kubernetes data engineering",
+        "careers & commun",
+        "choose the category that best fits your talk",
+        "cd & testing leadership",
+        "when you submit"
+      ],
+      "travel_sponsorship": "yes",
+      "speaker_perks": {
+        "travel": true
+      },
+      "proposal": {
+        "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
+        "abstract": "Most organizations want to adopt AI but struggle with the foundation: trustworthy, well-documented data. I'll show how I integrated LLMs into the analytics engineering workflow to auto-generate documentation, detect anomalies, and enforce governance rules \u2014 all within dbt and the modern data stack. This isn't AI hype \u2014 it's practical automation that increased documentation coverage by 35% and saved $3K/month in tooling costs. Attendees will leave with a playbook for adding AI to their own data workflows.",
+        "speaker_name": "Ayoade Adegbite",
+        "speaker_bio": "Senior Analytics Engineer and open-source creator with 5 published dbt packages on dbt Hub. I design scalable analytics infrastructure using dbt, Snowflake, BigQuery, and Airflow, and train data teams across Africa and globally through Behind The Data Academy. Tableau and Airflow certified.",
+        "speaker_email": "ayoadeadegbitee@gmail.com",
+        "speaker_website": "https://ayoadeabel.tech/",
+        "speaker_github": "https://github.com/tripleaceme",
+        "talk_level": "intermediate",
+        "talk_duration": 30,
+        "tags": [
+          "ai",
+          "llm",
+          "data-governance",
+          "dbt",
+          "automation"
+        ]
+      },
+      "match_scores": {
+        "composite_score": 0.446,
+        "tag_relevance": 0.52,
+        "talk_match_score": 0.078,
+        "urgency_score": 0.8,
+        "format_score": 0.6,
+        "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
+        "suggested_talk_level": "beginner",
+        "priority": "medium",
+        "travel_sponsorship": "yes"
+      },
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "timestamp": "2026-12-08T17:48:36.306510+00:00",
+          "note": "Auto-generated \u2014 Conference themes align with 'ai' (score: 17.0)"
+        }
+      ],
+      "created_at": "2026-12-08T17:48:36.306512+00:00",
+      "updated_at": "2026-12-08T17:48:36.306513+00:00",
       "submitted_at": null,
       "response_at": null,
       "notes": ""
@@ -2858,107 +2959,6 @@
       ],
       "created_at": "2026-04-08T12:28:22.665483+00:00",
       "updated_at": "2026-06-01T11:38:54.358476+00:00",
-      "submitted_at": null,
-      "response_at": null,
-      "notes": ""
-    },
-    {
-      "id": "0eb6447a4c03f5e0",
-      "cfp_id": "ef90dbd22159a888",
-      "cfp_title": "Scenic City Summit",
-      "cfp_url": "https://sessionize.com/SCS2027",
-      "cfp_source": "callfordataspeakers",
-      "cfp_deadline": "2027-01-06",
-      "event_date": "2027-07-22",
-      "event_location": "Chattanooga, Tennessee, United States",
-      "is_online": false,
-      "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
-      "talk_abstract": "Most organizations want to adopt AI but struggle with the foundation: trustworthy, well-documented data. I'll show how I integrated LLMs into the analytics engineering workflow to auto-generate documentation, detect anomalies, and enforce governance rules \u2014 all within dbt and the modern data stack. This isn't AI hype \u2014 it's practical automation that increased documentation coverage by 35% and saved $3K/month in tooling costs. Attendees will leave with a playbook for adding AI to their own data workflows.",
-      "talk_tags": [
-        "ai",
-        "llm",
-        "data-governance",
-        "dbt",
-        "automation"
-      ],
-      "talk_level": "intermediate",
-      "match_reason": "Conference themes align with 'ai' (score: 17.0)",
-      "conference_themes": [
-        "ai",
-        "cloud",
-        "devops",
-        "web",
-        "open-source",
-        "leadership",
-        "education",
-        "data",
-        "database",
-        "security",
-        "python",
-        "mobile",
-        "iot",
-        "testing"
-      ],
-      "conference_categories": [
-        "terraform",
-        "cloud",
-        "llms",
-        "range from software development",
-        "bicep) cloud platforms (azure",
-        "analytics & bi devops",
-        "ansible",
-        "security",
-        "ai & machine learning (generative ai",
-        "ai and data to automation",
-        "gcp) containers & kubernetes data engineering",
-        "careers & commun",
-        "choose the category that best fits your talk",
-        "cd & testing leadership",
-        "when you submit"
-      ],
-      "travel_sponsorship": "yes",
-      "speaker_perks": {
-        "travel": true
-      },
-      "proposal": {
-        "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
-        "abstract": "Most organizations want to adopt AI but struggle with the foundation: trustworthy, well-documented data. I'll show how I integrated LLMs into the analytics engineering workflow to auto-generate documentation, detect anomalies, and enforce governance rules \u2014 all within dbt and the modern data stack. This isn't AI hype \u2014 it's practical automation that increased documentation coverage by 35% and saved $3K/month in tooling costs. Attendees will leave with a playbook for adding AI to their own data workflows.",
-        "speaker_name": "Ayoade Adegbite",
-        "speaker_bio": "Senior Analytics Engineer and open-source creator with 5 published dbt packages on dbt Hub. I design scalable analytics infrastructure using dbt, Snowflake, BigQuery, and Airflow, and train data teams across Africa and globally through Behind The Data Academy. Tableau and Airflow certified.",
-        "speaker_email": "ayoadeadegbitee@gmail.com",
-        "speaker_website": "https://ayoadeabel.tech/",
-        "speaker_github": "https://github.com/tripleaceme",
-        "talk_level": "intermediate",
-        "talk_duration": 30,
-        "tags": [
-          "ai",
-          "llm",
-          "data-governance",
-          "dbt",
-          "automation"
-        ]
-      },
-      "match_scores": {
-        "composite_score": 0.416,
-        "tag_relevance": 0.52,
-        "talk_match_score": 0.078,
-        "urgency_score": 0.6,
-        "format_score": 0.6,
-        "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
-        "suggested_talk_level": "beginner",
-        "priority": "medium",
-        "travel_sponsorship": "yes"
-      },
-      "status": "draft",
-      "status_history": [
-        {
-          "status": "draft",
-          "timestamp": "2026-12-08T17:48:36.306510+00:00",
-          "note": "Auto-generated \u2014 Conference themes align with 'ai' (score: 17.0)"
-        }
-      ],
-      "created_at": "2026-12-08T17:48:36.306512+00:00",
-      "updated_at": "2026-12-08T17:48:36.306513+00:00",
       "submitted_at": null,
       "response_at": null,
       "notes": ""
