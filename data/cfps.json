@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_crawled": "2026-12-24T13:26:01.849184+00:00",
+    "last_crawled": "2026-12-25T13:14:31.979312+00:00",
     "total_cfps": 168,
     "open_cfps": 77,
     "sources_checked": 9,
@@ -8,7 +8,7 @@
     "expired_this_run": 0,
     "travel_sponsorship_yes": 5,
     "travel_sponsorship_partial": 3,
-    "last_scored": "2026-12-24T13:26:02.310664+00:00",
+    "last_scored": "2026-12-25T13:14:32.440376+00:00",
     "high_priority": 0,
     "medium_priority": 3,
     "above_threshold": 54
@@ -9545,10 +9545,10 @@
       ],
       "enriched_at": "2026-10-05T13:53:23.589177+00:00",
       "match_scores": {
-        "composite_score": 0.334,
+        "composite_score": 0.364,
         "tag_relevance": 0.193,
         "talk_match_score": 0.022,
-        "urgency_score": 0.8,
+        "urgency_score": 1.0,
         "format_score": 0.7,
         "suggested_talk": "From Stored Procedures to dbt: Modernizing Legacy Data Workflows",
         "suggested_talk_level": "intermediate",
