@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "last_updated": "2026-12-25T13:14:32.505782+00:00",
-    "total_applications": 145,
+    "last_updated": "2026-12-26T12:35:28.634559+00:00",
+    "total_applications": 146,
     "total_accepted": 0,
     "total_rejected": 0,
     "total_pending": 0,
-    "total_drafts": 54,
+    "total_drafts": 55,
     "total_expired": 91,
     "total_withdrawn": 0,
     "acceptance_rate": 0.0,
     "status_breakdown": {
       "expired": 91,
-      "draft": 54
+      "draft": 55
     },
     "unique_talk_titles": 6
   },
@@ -12111,6 +12111,91 @@
       ],
       "created_at": "2026-07-06T10:26:02.805561+00:00",
       "updated_at": "2026-07-14T08:08:05.791064+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": ""
+    },
+    {
+      "id": "a105a3c6fe03e7d0",
+      "cfp_id": "20296b3937574255",
+      "cfp_title": "rogerSuperBuilderAlpha/algorithmacy-conference",
+      "cfp_url": "https://github.com/rogerSuperBuilderAlpha/algorithmacy-conference",
+      "cfp_source": "github",
+      "cfp_deadline": "",
+      "event_date": "",
+      "event_location": "",
+      "is_online": true,
+      "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
+      "talk_abstract": "Most organizations want to adopt AI but struggle with the foundation: trustworthy, well-documented data. I'll show how I integrated LLMs into the analytics engineering workflow to auto-generate documentation, detect anomalies, and enforce governance rules \u2014 all within dbt and the modern data stack. This isn't AI hype \u2014 it's practical automation that increased documentation coverage by 35% and saved $3K/month in tooling costs. Attendees will leave with a playbook for adding AI to their own data workflows.",
+      "talk_tags": [
+        "ai",
+        "llm",
+        "data-governance",
+        "dbt",
+        "automation"
+      ],
+      "talk_level": "intermediate",
+      "match_reason": "Conference themes align with 'ai' (score: 5.5)",
+      "conference_themes": [
+        "ai",
+        "web",
+        "open-source",
+        "leadership",
+        "cloud",
+        "security",
+        "education",
+        "devops",
+        "mobile"
+      ],
+      "conference_categories": [
+        "and their guiding questions",
+        "algorithmacy call",
+        "papers conference resources readme mit",
+        "(pick one)"
+      ],
+      "travel_sponsorship": "yes",
+      "speaker_perks": {
+        "travel": true
+      },
+      "proposal": {
+        "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
+        "abstract": "Most organizations want to adopt AI but struggle with the foundation: trustworthy, well-documented data. I'll show how I integrated LLMs into the analytics engineering workflow to auto-generate documentation, detect anomalies, and enforce governance rules \u2014 all within dbt and the modern data stack. This isn't AI hype \u2014 it's practical automation that increased documentation coverage by 35% and saved $3K/month in tooling costs. Attendees will leave with a playbook for adding AI to their own data workflows.",
+        "speaker_name": "Ayoade Adegbite",
+        "speaker_bio": "Senior Analytics Engineer and open-source creator with 5 published dbt packages on dbt Hub. I design scalable analytics infrastructure using dbt, Snowflake, BigQuery, and Airflow, and train data teams across Africa and globally through Behind The Data Academy. Tableau and Airflow certified.",
+        "speaker_email": "ayoadeadegbitee@gmail.com",
+        "speaker_website": "https://ayoadeabel.tech/",
+        "speaker_github": "https://github.com/tripleaceme",
+        "talk_level": "intermediate",
+        "talk_duration": 30,
+        "tags": [
+          "ai",
+          "llm",
+          "data-governance",
+          "dbt",
+          "automation"
+        ]
+      },
+      "match_scores": {
+        "composite_score": 0.25,
+        "tag_relevance": 0.18,
+        "talk_match_score": 0.039,
+        "urgency_score": 0.1,
+        "format_score": 0.8,
+        "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
+        "suggested_talk_level": "beginner",
+        "priority": "low",
+        "travel_sponsorship": "yes"
+      },
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "timestamp": "2026-12-26T12:35:28.632578+00:00",
+          "note": "Auto-generated \u2014 Conference themes align with 'ai' (score: 5.5)"
+        }
+      ],
+      "created_at": "2026-12-26T12:35:28.632586+00:00",
+      "updated_at": "2026-12-26T12:35:28.632588+00:00",
       "submitted_at": null,
       "response_at": null,
       "notes": ""

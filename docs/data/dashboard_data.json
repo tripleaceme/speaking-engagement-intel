@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-25T13:14:32.561831+00:00",
+  "generated_at": "2026-12-26T12:35:28.685635+00:00",
   "speaker": {
     "name": "Ayoade Adegbite",
     "title": "Senior Analytics Engineer | Open Source Creator | Data Analytics Instructor",
     "tagline": "Building scalable analytics infrastructure and teaching teams to do the same"
   },
   "summary": {
-    "total_cfps_discovered": 168,
-    "open_cfps": 77,
+    "total_cfps_discovered": 169,
+    "open_cfps": 78,
     "expired_cfps": 91,
-    "total_applications": 145,
-    "drafts": 54,
+    "total_applications": 146,
+    "drafts": 55,
     "submitted": 0,
     "accepted": 0,
     "rejected": 0,
@@ -18,9 +18,9 @@
     "expired_apps": 91,
     "acceptance_rate": 0.0,
     "high_priority_cfps": 0,
-    "last_crawled": "2026-12-25T13:14:31.979312+00:00",
+    "last_crawled": "2026-12-26T12:35:26.773768+00:00",
     "sources_checked": 9,
-    "travel_yes": 5,
+    "travel_yes": 6,
     "travel_partial": 3,
     "travel_unknown": 69
   },
@@ -95,7 +95,7 @@
       "accepted": 0,
       "rejected": 0,
       "pending": 0,
-      "draft": 9
+      "draft": 10
     }
   ],
   "source_breakdown": [
@@ -109,7 +109,7 @@
     },
     {
       "source": "github",
-      "count": 16
+      "count": 17
     },
     {
       "source": "opensource",
@@ -123,24 +123,24 @@
   "priority_breakdown": {
     "high": 0,
     "medium": 3,
-    "low": 74
+    "low": 75
   },
   "tag_cloud": [
     {
       "tag": "ai",
-      "count": 75
+      "count": 76
     },
     {
       "tag": "web",
-      "count": 69
+      "count": 70
+    },
+    {
+      "tag": "open-source",
+      "count": 59
     },
     {
       "tag": "data",
       "count": 59
-    },
-    {
-      "tag": "open-source",
-      "count": 58
     },
     {
       "tag": "database",
@@ -148,31 +148,31 @@
     },
     {
       "tag": "leadership",
-      "count": 47
+      "count": 48
     },
     {
       "tag": "cloud",
-      "count": 46
+      "count": 47
     },
     {
       "tag": "education",
-      "count": 40
+      "count": 41
     },
     {
       "tag": "conference",
-      "count": 37
+      "count": 38
     },
     {
       "tag": "security",
-      "count": 35
+      "count": 36
     },
     {
       "tag": "devops",
-      "count": 35
+      "count": 36
     },
     {
       "tag": "call-for-papers",
-      "count": 19
+      "count": 20
     },
     {
       "tag": "in-person",
@@ -199,15 +199,15 @@
       "count": 12
     },
     {
+      "tag": "mobile",
+      "count": 11
+    },
+    {
       "tag": "blockchain",
       "count": 10
     },
     {
       "tag": "usergroup",
-      "count": 10
-    },
-    {
-      "tag": "mobile",
       "count": 10
     },
     {
@@ -3648,12 +3648,32 @@
       "match_reason": "Conference themes align with 'ai' (score: 4.0)",
       "is_online": false,
       "event_location": "New York, NY, U.S.A."
+    },
+    {
+      "id": "a105a3c6fe03e7d0",
+      "cfp_title": "rogerSuperBuilderAlpha/algorithmacy-conference",
+      "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
+      "cfp_source": "github",
+      "cfp_url": "https://github.com/rogerSuperBuilderAlpha/algorithmacy-conference",
+      "deadline": "",
+      "event_date": "",
+      "status": "draft",
+      "score": 0.25,
+      "priority": "low",
+      "created_at": "2026-12-26T12:35:28.632586+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": "",
+      "travel_sponsorship": "yes",
+      "match_reason": "Conference themes align with 'ai' (score: 5.5)",
+      "is_online": true,
+      "event_location": ""
     }
   ],
   "talk_performance": [
     {
       "title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
-      "applications": 52,
+      "applications": 53,
       "accepted": 0,
       "rejected": 0,
       "pending": 0,
