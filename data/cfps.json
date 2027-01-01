@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "last_crawled": "2026-12-31T13:59:42.634975+00:00",
-    "total_cfps": 169,
-    "open_cfps": 78,
+    "last_crawled": "2027-01-01T14:39:17.038029+00:00",
+    "total_cfps": 176,
+    "open_cfps": 83,
     "sources_checked": 9,
-    "new_this_run": 0,
-    "expired_this_run": 0,
+    "new_this_run": 7,
+    "expired_this_run": 2,
     "travel_sponsorship_yes": 6,
     "travel_sponsorship_partial": 3,
-    "last_scored": "2026-12-31T13:59:43.180406+00:00",
+    "last_scored": "2027-01-01T14:39:21.807521+00:00",
     "high_priority": 0,
     "medium_priority": 3,
-    "above_threshold": 55
+    "above_threshold": 58
   },
   "cfps": [
     {
@@ -8846,10 +8846,10 @@
       ],
       "enriched_at": "2026-09-14T12:04:59.471192+00:00",
       "match_scores": {
-        "composite_score": 0.363,
+        "composite_score": 0.393,
         "tag_relevance": 0.512,
         "talk_match_score": 0.078,
-        "urgency_score": 0.4,
+        "urgency_score": 0.6,
         "format_score": 0.5,
         "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
         "suggested_talk_level": "beginner",
@@ -9149,7 +9149,7 @@
       "travel_sponsorship": "unknown",
       "event_type": "conference,precon",
       "discovered_at": "2026-09-28T13:11:04.607527+00:00",
-      "status": "open",
+      "status": "expired",
       "themes": [
         {
           "theme": "ai",
@@ -9208,17 +9208,7 @@
         "twitter"
       ],
       "enriched_at": "2026-09-28T13:11:06.313470+00:00",
-      "match_scores": {
-        "composite_score": 0.456,
-        "tag_relevance": 0.504,
-        "talk_match_score": 0.098,
-        "urgency_score": 1.0,
-        "format_score": 0.5,
-        "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
-        "suggested_talk_level": "beginner",
-        "priority": "medium",
-        "travel_sponsorship": "unknown"
-      }
+      "match_scores": null
     },
     {
       "id": "e94ef3ffb380788e",
@@ -10711,7 +10701,7 @@
       "travel_sponsorship": "unknown",
       "event_type": "usergroup",
       "discovered_at": "2026-11-26T16:32:11.856442+00:00",
-      "status": "open",
+      "status": "expired",
       "themes": [
         {
           "theme": "ai",
@@ -10723,17 +10713,7 @@
         }
       ],
       "enriched_at": "2026-11-26T16:32:13.694651+00:00",
-      "match_scores": {
-        "composite_score": 0.32,
-        "tag_relevance": 0.18,
-        "talk_match_score": 0.022,
-        "urgency_score": 1.0,
-        "format_score": 0.5,
-        "suggested_talk": "From Stored Procedures to dbt: Modernizing Legacy Data Workflows",
-        "suggested_talk_level": "intermediate",
-        "priority": "low",
-        "travel_sponsorship": "unknown"
-      }
+      "match_scores": null
     },
     {
       "id": "095d2a434e972dda",
@@ -10902,10 +10882,10 @@
       ],
       "enriched_at": "2026-11-27T16:18:33.487503+00:00",
       "match_scores": {
-        "composite_score": 0.264,
+        "composite_score": 0.294,
         "tag_relevance": 0.173,
         "talk_match_score": 0.08,
-        "urgency_score": 0.4,
+        "urgency_score": 0.6,
         "format_score": 0.6,
         "suggested_talk": "The Modern Data Stack on a Budget: Replacing $3K/month Tools with Open Source",
         "suggested_talk_level": "beginner",
@@ -11854,6 +11834,375 @@
         "suggested_talk_level": "beginner",
         "priority": "low",
         "travel_sponsorship": "yes"
+      }
+    },
+    {
+      "id": "8d9850a29a545fc8",
+      "source": "confs.tech",
+      "title": "3rd International Conference on Artificial Intelligence and Data Science",
+      "url": "https://datascience.averconferences.com",
+      "cfp_url": "https://datascience.averconferences.com/abstract.php",
+      "description": "We invite original papers and case studies in the field of Artificial Intelligence and Data Science. Please wait while your document is being uploaded and verified. Do not close or refresh this page.",
+      "tags": [
+        "ai",
+        "data",
+        "education",
+        "security",
+        "open-source"
+      ],
+      "deadline": "2027-01-18",
+      "event_date": "2027-02-01",
+      "location": "Dubai, United Arab Emirates",
+      "is_online": false,
+      "travel_sponsorship": "unknown",
+      "event_type": "conference",
+      "discovered_at": "2027-01-01T14:39:03.008434+00:00",
+      "status": "open",
+      "themes": [
+        {
+          "theme": "ai",
+          "confidence": 1.0
+        },
+        {
+          "theme": "security",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "education",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "data",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "open-source",
+          "confidence": 0.3333333333333333
+        }
+      ],
+      "submission_fields": [
+        "title",
+        "abstract",
+        "category"
+      ],
+      "enriched_at": "2027-01-01T14:39:18.563000+00:00",
+      "match_scores": {
+        "composite_score": 0.353,
+        "tag_relevance": 0.341,
+        "talk_match_score": 0.08,
+        "urgency_score": 0.6,
+        "format_score": 0.6,
+        "suggested_talk": "The Modern Data Stack on a Budget: Replacing $3K/month Tools with Open Source",
+        "suggested_talk_level": "beginner",
+        "priority": "low",
+        "travel_sponsorship": "unknown"
+      }
+    },
+    {
+      "id": "6d62561b8a3f1908",
+      "source": "confs.tech",
+      "title": "AI Coding Summit Asia",
+      "url": "https://aicodingsummit.com/asia",
+      "cfp_url": "https://gitnation.com/events/ai-coding-summit-singapore-2027/cfp",
+      "description": "Log In GitNation FAQ Support/Feedback Nation`s stats Log in 0 Sign in to your account Sign in with X Sign in with GitHub Sign in with LinkedIn Or continue with Email Sign up.",
+      "tags": [
+        "ai",
+        "data"
+      ],
+      "deadline": "2027-01-12",
+      "event_date": "2027-04-15",
+      "location": "Singapore, Singapore",
+      "is_online": false,
+      "travel_sponsorship": "unknown",
+      "event_type": "conference",
+      "discovered_at": "2027-01-01T14:39:03.008493+00:00",
+      "status": "open",
+      "themes": [
+        {
+          "theme": "ai",
+          "confidence": 0.3333333333333333
+        }
+      ],
+      "enriched_at": "2027-01-01T14:39:19.150318+00:00",
+      "match_scores": {
+        "composite_score": 0.316,
+        "tag_relevance": 0.18,
+        "talk_match_score": 0.044,
+        "urgency_score": 0.8,
+        "format_score": 0.6,
+        "suggested_talk": "Building Internal Analytics Tools with Streamlit and Snowflake",
+        "suggested_talk_level": "intermediate",
+        "priority": "low",
+        "travel_sponsorship": "unknown"
+      }
+    },
+    {
+      "id": "ce957effc7311a45",
+      "source": "confs.tech",
+      "title": "AI in Production",
+      "url": "https://ai-in-production.jumpingrivers.com",
+      "cfp_url": "https://ai-in-production.jumpingrivers.com/#abstracts",
+      "description": "Get tickets \u2192   Submit a talk   View schedule                     Date   10\u201311 June 2027       Location   Newcastle upon Tyne, UK       Format   Workshops + Talks                     About the conference        \nWhere AI meets  production. Find us at  The Catalyst , 3 Science Square, Newcastle Helix, Newcastle, NE4 5TG. Want to support our conference?  Get in touch !       Why attend   Talks from people doing the work.",
+      "tags": [
+        "python",
+        "web",
+        "leadership",
+        "cloud",
+        "ai",
+        "data",
+        "devops",
+        "education",
+        "open-source"
+      ],
+      "deadline": "2027-01-29",
+      "event_date": "2027-06-10",
+      "location": "Newcastle-Upon-Tyne, U.K.",
+      "is_online": false,
+      "travel_sponsorship": "unknown",
+      "event_type": "conference",
+      "discovered_at": "2027-01-01T14:39:03.008530+00:00",
+      "status": "open",
+      "themes": [
+        {
+          "theme": "ai",
+          "confidence": 1.0
+        },
+        {
+          "theme": "devops",
+          "confidence": 1.0
+        },
+        {
+          "theme": "open-source",
+          "confidence": 1.0
+        },
+        {
+          "theme": "cloud",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "education",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "data",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "web",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "python",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "leadership",
+          "confidence": 0.3333333333333333
+        }
+      ],
+      "submission_fields": [
+        "title",
+        "abstract",
+        "topic"
+      ],
+      "enriched_at": "2027-01-01T14:39:19.552160+00:00",
+      "match_scores": {
+        "composite_score": 0.41,
+        "tag_relevance": 0.497,
+        "talk_match_score": 0.089,
+        "urgency_score": 0.6,
+        "format_score": 0.6,
+        "suggested_talk": "Building Internal Analytics Tools with Streamlit and Snowflake",
+        "suggested_talk_level": "intermediate",
+        "priority": "medium",
+        "travel_sponsorship": "unknown"
+      }
+    },
+    {
+      "id": "e74084e85cd4315a",
+      "source": "confs.tech",
+      "title": "Accelerate Tomorrow AI Summit",
+      "url": "https://www.acceleratetomorrow.com",
+      "cfp_url": "https://www.acceleratetomorrow.com/become-a-speaker#speakersform",
+      "description": "Become a Speaker Speakers Partners Agenda Location About Login Join ATS Speakers Partners Agenda Location About Login Join ATS Berlin | 15-16 June 2027 Become a Speaker at ATS Share your expertise with 2,000+ business and AI leaders and help shape how organizations adopt, implement and scale AI. Become a Speaker The ATS Stage Share Your AI Success Story Speaking at Accelerate Tomorrow AI Summit (ATS) gives you the opportunity to share your experience with senior executives and decision-makers responsible for enterprise AI adoption. Present real-world applications, discuss implementation challenges and share measurable results that other business leaders can learn from.",
+      "tags": [
+        "web",
+        "leadership",
+        "ai",
+        "data",
+        "education",
+        "mobile",
+        "open-source"
+      ],
+      "deadline": "2027-05-01",
+      "event_date": "2027-06-15",
+      "location": "Berlin, Germany",
+      "is_online": false,
+      "travel_sponsorship": "unknown",
+      "event_type": "conference",
+      "discovered_at": "2027-01-01T14:39:03.008546+00:00",
+      "status": "open",
+      "themes": [
+        {
+          "theme": "web",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "leadership",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "theme": "ai",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "open-source",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "education",
+          "confidence": 0.3333333333333333
+        },
+        {
+          "theme": "mobile",
+          "confidence": 0.3333333333333333
+        }
+      ],
+      "categories": [
+        "operations and people",
+        "from strategy and implementation to governance"
+      ],
+      "speaker_perks": {
+        "honorarium": true
+      },
+      "submission_fields": [
+        "topic"
+      ],
+      "enriched_at": "2027-01-01T14:39:19.816765+00:00",
+      "match_scores": {
+        "composite_score": 0.3,
+        "tag_relevance": 0.327,
+        "talk_match_score": 0.118,
+        "urgency_score": 0.2,
+        "format_score": 0.6,
+        "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
+        "suggested_talk_level": "beginner",
+        "priority": "low",
+        "travel_sponsorship": "unknown"
+      }
+    },
+    {
+      "id": "d74eb1a0b397bbfc",
+      "source": "confs.tech",
+      "title": "React Summit Asia",
+      "url": "https://reactsummit.asia",
+      "cfp_url": "https://gitnation.com/events/react-summit-asia/cfp",
+      "description": "Log In GitNation FAQ Support/Feedback Nation`s stats Log in 0 Sign in to your account Sign in with X Sign in with GitHub Sign in with LinkedIn Or continue with Email Sign up.",
+      "tags": [
+        "javascript",
+        "ai"
+      ],
+      "deadline": "2027-01-04",
+      "event_date": "2027-04-15",
+      "location": "Singapore, Singapore",
+      "is_online": false,
+      "travel_sponsorship": "unknown",
+      "event_type": "conference",
+      "discovered_at": "2027-01-01T14:39:03.470275+00:00",
+      "status": "open",
+      "themes": [
+        {
+          "theme": "ai",
+          "confidence": 0.3333333333333333
+        }
+      ],
+      "enriched_at": "2027-01-01T14:39:20.539189+00:00",
+      "match_scores": {
+        "composite_score": 0.277,
+        "tag_relevance": 0.0,
+        "talk_match_score": 0.022,
+        "urgency_score": 1.0,
+        "format_score": 0.6,
+        "suggested_talk": "Building Internal Analytics Tools with Streamlit and Snowflake",
+        "suggested_talk_level": "intermediate",
+        "priority": "low",
+        "travel_sponsorship": "unknown"
+      }
+    },
+    {
+      "id": "04b5efa3b811cdfb",
+      "source": "confs.tech",
+      "title": "JSNation",
+      "url": "https://jsnation.com",
+      "cfp_url": "https://gitnation.com/events/jsnation-2027/cfp",
+      "description": "Log In GitNation FAQ Support/Feedback Nation`s stats Log in 0 Sign in to your account Sign in with X Sign in with GitHub Sign in with LinkedIn Or continue with Email Sign up.",
+      "tags": [
+        "javascript",
+        "ai"
+      ],
+      "deadline": "2027-03-01",
+      "event_date": "2027-05-21",
+      "location": "Amsterdam, Netherlands",
+      "is_online": false,
+      "travel_sponsorship": "unknown",
+      "event_type": "conference",
+      "discovered_at": "2027-01-01T14:39:03.470314+00:00",
+      "status": "open",
+      "themes": [
+        {
+          "theme": "ai",
+          "confidence": 0.3333333333333333
+        }
+      ],
+      "enriched_at": "2027-01-01T14:39:21.161879+00:00",
+      "match_scores": {
+        "composite_score": 0.167,
+        "tag_relevance": 0.0,
+        "talk_match_score": 0.022,
+        "urgency_score": 0.4,
+        "format_score": 0.5,
+        "suggested_talk": "Building Internal Analytics Tools with Streamlit and Snowflake",
+        "suggested_talk_level": "intermediate",
+        "priority": "low",
+        "travel_sponsorship": "unknown"
+      }
+    },
+    {
+      "id": "50a36c187684ecbf",
+      "source": "confs.tech",
+      "title": "React Summit",
+      "url": "https://reactsummit.com",
+      "cfp_url": "https://gitnation.com/events/react-summit-2027/cfp",
+      "description": "Log In GitNation FAQ Support/Feedback Nation`s stats Log in 0 Sign in to your account Sign in with X Sign in with GitHub Sign in with LinkedIn Or continue with Email Sign up.",
+      "tags": [
+        "javascript",
+        "ai"
+      ],
+      "deadline": "2027-02-05",
+      "event_date": "2027-05-21",
+      "location": "Amsterdam, Netherlands",
+      "is_online": false,
+      "travel_sponsorship": "unknown",
+      "event_type": "conference",
+      "discovered_at": "2027-01-01T14:39:03.470341+00:00",
+      "status": "open",
+      "themes": [
+        {
+          "theme": "ai",
+          "confidence": 0.3333333333333333
+        }
+      ],
+      "enriched_at": "2027-01-01T14:39:21.723029+00:00",
+      "match_scores": {
+        "composite_score": 0.187,
+        "tag_relevance": 0.0,
+        "talk_match_score": 0.022,
+        "urgency_score": 0.4,
+        "format_score": 0.6,
+        "suggested_talk": "Building Internal Analytics Tools with Streamlit and Snowflake",
+        "suggested_talk_level": "intermediate",
+        "priority": "low",
+        "travel_sponsorship": "unknown"
       }
     }
   ]

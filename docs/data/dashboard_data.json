@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-31T13:59:43.261910+00:00",
+  "generated_at": "2027-01-01T14:39:21.921618+00:00",
   "speaker": {
     "name": "Ayoade Adegbite",
     "title": "Senior Analytics Engineer | Open Source Creator | Data Analytics Instructor",
     "tagline": "Building scalable analytics infrastructure and teaching teams to do the same"
   },
   "summary": {
-    "total_cfps_discovered": 169,
-    "open_cfps": 78,
-    "expired_cfps": 91,
-    "total_applications": 146,
-    "drafts": 55,
+    "total_cfps_discovered": 176,
+    "open_cfps": 83,
+    "expired_cfps": 93,
+    "total_applications": 151,
+    "drafts": 58,
     "submitted": 0,
     "accepted": 0,
     "rejected": 0,
     "withdrawn": 0,
-    "expired_apps": 91,
+    "expired_apps": 93,
     "acceptance_rate": 0.0,
     "high_priority_cfps": 0,
-    "last_crawled": "2026-12-31T13:59:42.634975+00:00",
+    "last_crawled": "2027-01-01T14:39:17.038029+00:00",
     "sources_checked": 9,
     "travel_yes": 6,
     "travel_partial": 3,
-    "travel_unknown": 69
+    "travel_unknown": 74
   },
   "timeline": [
     {
@@ -71,7 +71,7 @@
       "accepted": 0,
       "rejected": 0,
       "pending": 0,
-      "draft": 3
+      "draft": 2
     },
     {
       "month": "2026-10",
@@ -95,7 +95,15 @@
       "accepted": 0,
       "rejected": 0,
       "pending": 0,
-      "draft": 10
+      "draft": 9
+    },
+    {
+      "month": "2027-01",
+      "applied": 0,
+      "accepted": 0,
+      "rejected": 0,
+      "pending": 0,
+      "draft": 5
     }
   ],
   "source_breakdown": [
@@ -105,7 +113,7 @@
     },
     {
       "source": "confs.tech",
-      "count": 53
+      "count": 60
     },
     {
       "source": "github",
@@ -123,12 +131,12 @@
   "priority_breakdown": {
     "high": 0,
     "medium": 3,
-    "low": 75
+    "low": 80
   },
   "tag_cloud": [
     {
       "tag": "ai",
-      "count": 76
+      "count": 81
     },
     {
       "tag": "web",
@@ -136,19 +144,19 @@
     },
     {
       "tag": "open-source",
-      "count": 59
+      "count": 61
     },
     {
       "tag": "data",
-      "count": 59
+      "count": 61
     },
     {
       "tag": "database",
-      "count": 53
+      "count": 52
     },
     {
       "tag": "leadership",
-      "count": 48
+      "count": 49
     },
     {
       "tag": "cloud",
@@ -156,7 +164,7 @@
     },
     {
       "tag": "education",
-      "count": 41
+      "count": 43
     },
     {
       "tag": "conference",
@@ -188,35 +196,35 @@
     },
     {
       "tag": "testing",
-      "count": 16
+      "count": 15
     },
     {
       "tag": "europe",
-      "count": 15
+      "count": 13
+    },
+    {
+      "tag": "mobile",
+      "count": 12
     },
     {
       "tag": "north america",
       "count": 12
     },
     {
-      "tag": "mobile",
-      "count": 11
-    },
-    {
       "tag": "blockchain",
       "count": 10
     },
     {
-      "tag": "usergroup",
-      "count": 10
+      "tag": "python",
+      "count": 9
     },
     {
       "tag": "event-management",
       "count": 9
     },
     {
-      "tag": "python",
-      "count": 8
+      "tag": "usergroup",
+      "count": 9
     },
     {
       "tag": "cloudflare-workers",
@@ -274,29 +282,29 @@
       "event_type": "conference"
     },
     {
-      "id": "819351f5da220253",
-      "title": "SQLDay 2027",
-      "source": "callfordataspeakers",
-      "url": "https://sessionize.com/sqlday-2027",
-      "deadline": "2026-12-31",
-      "event_date": "2027-05-10",
-      "location": "Wroc\u0142aw, Poland",
+      "id": "ce957effc7311a45",
+      "title": "AI in Production",
+      "source": "confs.tech",
+      "url": "https://ai-in-production.jumpingrivers.com/#abstracts",
+      "deadline": "2027-01-29",
+      "event_date": "2027-06-10",
+      "location": "Newcastle-Upon-Tyne, U.K.",
       "is_online": false,
       "tags": [
-        "conference,precon",
-        "security",
-        "ai",
-        "education",
-        "europe"
+        "python",
+        "web",
+        "leadership",
+        "cloud",
+        "ai"
       ],
-      "score": 0.456,
+      "score": 0.41,
       "priority": "medium",
-      "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
-      "tag_relevance": 0.504,
-      "talk_match": 0.098,
-      "urgency": 1.0,
+      "suggested_talk": "Building Internal Analytics Tools with Streamlit and Snowflake",
+      "tag_relevance": 0.497,
+      "talk_match": 0.089,
+      "urgency": 0.6,
       "travel_sponsorship": "unknown",
-      "event_type": "conference,precon"
+      "event_type": "conference"
     },
     {
       "id": "61ea5f6609c37d27",
@@ -322,6 +330,31 @@
       "urgency": 0.2,
       "travel_sponsorship": "unknown",
       "event_type": "usergroup"
+    },
+    {
+      "id": "a3f5bb0642a8175a",
+      "title": "Data Saturday #93 - Brisbane 2027",
+      "source": "callfordataspeakers",
+      "url": "https://sessionize.com/data-saturday-93-brisbane-2027",
+      "deadline": "2027-01-31",
+      "event_date": "2027-04-03",
+      "location": "Brisbane, Australia",
+      "is_online": false,
+      "tags": [
+        "database",
+        "cloud",
+        "leadership",
+        "education",
+        "devops"
+      ],
+      "score": 0.393,
+      "priority": "low",
+      "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
+      "tag_relevance": 0.512,
+      "talk_match": 0.078,
+      "urgency": 0.6,
+      "travel_sponsorship": "unknown",
+      "event_type": "conference"
     },
     {
       "id": "d3ab0d0d22fba321",
@@ -473,31 +506,6 @@
       "event_type": "usergroup"
     },
     {
-      "id": "a3f5bb0642a8175a",
-      "title": "Data Saturday #93 - Brisbane 2027",
-      "source": "callfordataspeakers",
-      "url": "https://sessionize.com/data-saturday-93-brisbane-2027",
-      "deadline": "2027-01-31",
-      "event_date": "2027-04-03",
-      "location": "Brisbane, Australia",
-      "is_online": false,
-      "tags": [
-        "database",
-        "cloud",
-        "leadership",
-        "education",
-        "devops"
-      ],
-      "score": 0.363,
-      "priority": "low",
-      "suggested_talk": "Democratizing Data Education in Africa Through Open Source Tools",
-      "tag_relevance": 0.512,
-      "talk_match": 0.078,
-      "urgency": 0.4,
-      "travel_sponsorship": "unknown",
-      "event_type": "conference"
-    },
-    {
       "id": "7e77149583ae77e7",
       "title": "sreday/cfp.ninja",
       "source": "github",
@@ -569,6 +577,31 @@
       "tag_relevance": 0.534,
       "talk_match": 0.118,
       "urgency": 0.1,
+      "travel_sponsorship": "unknown",
+      "event_type": "conference"
+    },
+    {
+      "id": "8d9850a29a545fc8",
+      "title": "3rd International Conference on Artificial Intelligence and Data Science",
+      "source": "confs.tech",
+      "url": "https://datascience.averconferences.com/abstract.php",
+      "deadline": "2027-01-18",
+      "event_date": "2027-02-01",
+      "location": "Dubai, United Arab Emirates",
+      "is_online": false,
+      "tags": [
+        "ai",
+        "data",
+        "education",
+        "security",
+        "open-source"
+      ],
+      "score": 0.353,
+      "priority": "low",
+      "suggested_talk": "The Modern Data Stack on a Budget: Replacing $3K/month Tools with Open Source",
+      "tag_relevance": 0.341,
+      "talk_match": 0.08,
+      "urgency": 0.6,
       "travel_sponsorship": "unknown",
       "event_type": "conference"
     },
@@ -694,31 +727,6 @@
       "tag_relevance": 0.518,
       "talk_match": 0.082,
       "urgency": 0.1,
-      "travel_sponsorship": "unknown",
-      "event_type": "usergroup"
-    },
-    {
-      "id": "04c1e7df2748870d",
-      "title": "Power BI & Fabric Barcelona January 2027 (powered by InnoIT)",
-      "source": "callfordataspeakers",
-      "url": "https://sessionize.com/power-bi-fabric-barcelona-jan-2027",
-      "deadline": "2026-12-31",
-      "event_date": "2027-01-20",
-      "location": "InnoIT, Carrer de la Diputaci\u00f3, 280, Bajos 2\u00aa, Eixample, 08009 Barcelona",
-      "is_online": false,
-      "tags": [
-        "data",
-        "usergroup",
-        "ai",
-        "europe",
-        "web"
-      ],
-      "score": 0.32,
-      "priority": "low",
-      "suggested_talk": "From Stored Procedures to dbt: Modernizing Legacy Data Workflows",
-      "tag_relevance": 0.18,
-      "talk_match": 0.022,
-      "urgency": 1.0,
       "travel_sponsorship": "unknown",
       "event_type": "usergroup"
     },
@@ -917,7 +925,7 @@
       "cfp_url": "https://sessionize.com/sqlday-2027",
       "deadline": "2026-12-31",
       "event_date": "2027-05-10",
-      "status": "draft",
+      "status": "expired",
       "score": 0.456,
       "priority": "medium",
       "created_at": "2026-09-28T13:11:06.477770+00:00",
@@ -1530,6 +1538,26 @@
       "event_location": "Baton Rouge, Louisiana, United States"
     },
     {
+      "id": "68275718388785ea",
+      "cfp_title": "AI in Production",
+      "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
+      "cfp_source": "confs.tech",
+      "cfp_url": "https://ai-in-production.jumpingrivers.com/#abstracts",
+      "deadline": "2027-01-29",
+      "event_date": "2027-06-10",
+      "status": "draft",
+      "score": 0.41,
+      "priority": "medium",
+      "created_at": "2027-01-01T14:39:21.866083+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": "",
+      "travel_sponsorship": "unknown",
+      "match_reason": "Conference themes align with 'ai' (score: 6.5)",
+      "is_online": false,
+      "event_location": "Newcastle-Upon-Tyne, U.K."
+    },
+    {
       "id": "7f82ee61109f3fc7",
       "cfp_title": "Day of Data Albany 2026",
       "talk_title": "Democratizing Data Education: Training 900+ Analysts Across 7 Countries",
@@ -1788,6 +1816,26 @@
       "match_reason": "Conference themes align with 'cloud' (score: 4.5)",
       "is_online": true,
       "event_location": "London, U.K."
+    },
+    {
+      "id": "6c09e9e9c2e9683f",
+      "cfp_title": "Data Saturday #93 - Brisbane 2027",
+      "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
+      "cfp_source": "callfordataspeakers",
+      "cfp_url": "https://sessionize.com/data-saturday-93-brisbane-2027",
+      "deadline": "2027-01-31",
+      "event_date": "2027-04-03",
+      "status": "draft",
+      "score": 0.393,
+      "priority": "low",
+      "created_at": "2026-09-14T12:04:59.588597+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": "",
+      "travel_sponsorship": "unknown",
+      "match_reason": "Conference themes align with 'ai' (score: 5.0)",
+      "is_online": false,
+      "event_location": "Brisbane, Australia"
     },
     {
       "id": "c0c1558fe3d0831e",
@@ -2090,26 +2138,6 @@
       "event_location": "Amsterdam, Netherlands"
     },
     {
-      "id": "6c09e9e9c2e9683f",
-      "cfp_title": "Data Saturday #93 - Brisbane 2027",
-      "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
-      "cfp_source": "callfordataspeakers",
-      "cfp_url": "https://sessionize.com/data-saturday-93-brisbane-2027",
-      "deadline": "2027-01-31",
-      "event_date": "2027-04-03",
-      "status": "draft",
-      "score": 0.363,
-      "priority": "low",
-      "created_at": "2026-09-14T12:04:59.588597+00:00",
-      "submitted_at": null,
-      "response_at": null,
-      "notes": "",
-      "travel_sponsorship": "unknown",
-      "match_reason": "Conference themes align with 'ai' (score: 5.0)",
-      "is_online": false,
-      "event_location": "Brisbane, Australia"
-    },
-    {
       "id": "ff2bca83f7780b86",
       "cfp_title": "Code Europe",
       "talk_title": "The Modern Data Stack on a Budget: Replacing Enterprise Tools with Open Source",
@@ -2188,6 +2216,26 @@
       "match_reason": "Conference themes align with 'ai' (score: 11.5)",
       "is_online": false,
       "event_location": "MTN corporate office, Randburg, Johannesburg"
+    },
+    {
+      "id": "c71c3b065fd787bd",
+      "cfp_title": "3rd International Conference on Artificial Intelligence and Data Science",
+      "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
+      "cfp_source": "confs.tech",
+      "cfp_url": "https://datascience.averconferences.com/abstract.php",
+      "deadline": "2027-01-18",
+      "event_date": "2027-02-01",
+      "status": "draft",
+      "score": 0.353,
+      "priority": "low",
+      "created_at": "2027-01-01T14:39:21.865957+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": "",
+      "travel_sponsorship": "unknown",
+      "match_reason": "Conference themes align with 'ai' (score: 6.5)",
+      "is_online": false,
+      "event_location": "Dubai, United Arab Emirates"
     },
     {
       "id": "b6517bb572c459b1",
@@ -2617,7 +2665,7 @@
       "cfp_url": "https://sessionize.com/power-bi-fabric-barcelona-jan-2027",
       "deadline": "2026-12-31",
       "event_date": "2027-01-20",
-      "status": "draft",
+      "status": "expired",
       "score": 0.32,
       "priority": "low",
       "created_at": "2026-12-02T01:30:02.094348+00:00",
@@ -2708,6 +2756,26 @@
       "match_reason": "Conference themes align with 'education' (score: 9.0)",
       "is_online": false,
       "event_location": "University of Manitoba,, Engineering and Information Technology Complex, 75 Chancellors Circle, Winnipeg MB,"
+    },
+    {
+      "id": "6d3bebf7ef21defe",
+      "cfp_title": "AI Coding Summit Asia",
+      "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
+      "cfp_source": "confs.tech",
+      "cfp_url": "https://gitnation.com/events/ai-coding-summit-singapore-2027/cfp",
+      "deadline": "2027-01-12",
+      "event_date": "2027-04-15",
+      "status": "draft",
+      "score": 0.316,
+      "priority": "low",
+      "created_at": "2027-01-01T14:39:21.866004+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": "",
+      "travel_sponsorship": "unknown",
+      "match_reason": "Conference themes align with 'ai' (score: 4.5)",
+      "is_online": false,
+      "event_location": "Singapore, Singapore"
     },
     {
       "id": "f149cccfc6c966ed",
@@ -2930,6 +2998,26 @@
       "event_location": "Amsterdam, Netherlands"
     },
     {
+      "id": "db97c82e9701b5f8",
+      "cfp_title": "Accelerate Tomorrow AI Summit",
+      "talk_title": "Scaling Data Culture: How One Analytics Engineer Can Change an Organization",
+      "cfp_source": "confs.tech",
+      "cfp_url": "https://www.acceleratetomorrow.com/become-a-speaker#speakersform",
+      "deadline": "2027-05-01",
+      "event_date": "2027-06-15",
+      "status": "draft",
+      "score": 0.3,
+      "priority": "low",
+      "created_at": "2027-01-01T14:39:21.866168+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": "",
+      "travel_sponsorship": "unknown",
+      "match_reason": "Conference themes align with 'leadership' (score: 6.0)",
+      "is_online": false,
+      "event_location": "Berlin, Germany"
+    },
+    {
       "id": "500f57ff34049f6a",
       "cfp_title": "I Built a CFP Copilot with Amazon Quick - From Prompt to Published App in Under 1 Hour",
       "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
@@ -3008,6 +3096,26 @@
       "match_reason": "Conference themes align with 'database' (score: 0.5)",
       "is_online": true,
       "event_location": "TBD, TBD"
+    },
+    {
+      "id": "3d0ce04653fc2eab",
+      "cfp_title": "Data Conference Switzerland 2027",
+      "talk_title": "Building Trust in Data: Documentation Automation & Quality Engineering at Scale",
+      "cfp_source": "callfordataspeakers",
+      "cfp_url": "https://sessionize.com/data-conference-switzerland-2027",
+      "deadline": "2027-01-31",
+      "event_date": "2027-05-21",
+      "status": "draft",
+      "score": 0.294,
+      "priority": "low",
+      "created_at": "2026-12-02T01:30:02.094550+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": "",
+      "travel_sponsorship": "partial",
+      "match_reason": "Conference themes align with 'data' (score: 6.2)",
+      "is_online": false,
+      "event_location": "Z\u00fcrich, Switzerland"
     },
     {
       "id": "9c40017725216ae5",
@@ -3190,6 +3298,26 @@
       "event_location": "Pittsburgh, Pennsylvania, United States"
     },
     {
+      "id": "9432be2dc5668687",
+      "cfp_title": "React Summit Asia",
+      "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
+      "cfp_source": "confs.tech",
+      "cfp_url": "https://gitnation.com/events/react-summit-asia/cfp",
+      "deadline": "2027-01-04",
+      "event_date": "2027-04-15",
+      "status": "draft",
+      "score": 0.277,
+      "priority": "low",
+      "created_at": "2027-01-01T14:39:21.866204+00:00",
+      "submitted_at": null,
+      "response_at": null,
+      "notes": "",
+      "travel_sponsorship": "unknown",
+      "match_reason": "Conference themes align with 'ai' (score: 4.0)",
+      "is_online": false,
+      "event_location": "Singapore, Singapore"
+    },
+    {
       "id": "42a12b7a32832a65",
       "cfp_title": "TechTok",
       "talk_title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
@@ -3288,26 +3416,6 @@
       "match_reason": "Conference themes align with 'data' (score: 2.5)",
       "is_online": false,
       "event_location": "Microsoft Toronto HQ, 81 Bay St.,, Toronto, ON  M5J 0E7,"
-    },
-    {
-      "id": "3d0ce04653fc2eab",
-      "cfp_title": "Data Conference Switzerland 2027",
-      "talk_title": "Building Trust in Data: Documentation Automation & Quality Engineering at Scale",
-      "cfp_source": "callfordataspeakers",
-      "cfp_url": "https://sessionize.com/data-conference-switzerland-2027",
-      "deadline": "2027-01-31",
-      "event_date": "2027-05-21",
-      "status": "draft",
-      "score": 0.264,
-      "priority": "low",
-      "created_at": "2026-12-02T01:30:02.094550+00:00",
-      "submitted_at": null,
-      "response_at": null,
-      "notes": "",
-      "travel_sponsorship": "partial",
-      "match_reason": "Conference themes align with 'data' (score: 6.2)",
-      "is_online": false,
-      "event_location": "Z\u00fcrich, Switzerland"
     },
     {
       "id": "ab70c364fbf1374a",
@@ -3673,7 +3781,7 @@
   "talk_performance": [
     {
       "title": "AI-Powered Data Governance: From Manual Documentation to Automated Trust",
-      "applications": 53,
+      "applications": 57,
       "accepted": 0,
       "rejected": 0,
       "pending": 0,
@@ -3705,7 +3813,7 @@
     },
     {
       "title": "Scaling Data Culture: How One Analytics Engineer Can Change an Organization",
-      "applications": 9,
+      "applications": 10,
       "accepted": 0,
       "rejected": 0,
       "pending": 0,
@@ -3754,24 +3862,6 @@
   ],
   "upcoming_deadlines": [
     {
-      "title": "SQLDay 2027",
-      "deadline": "2026-12-31",
-      "source": "callfordataspeakers",
-      "score": 0.456,
-      "url": "https://sessionize.com/sqlday-2027",
-      "travel_sponsorship": "unknown",
-      "location": "Wroc\u0142aw, Poland"
-    },
-    {
-      "title": "Power BI & Fabric Barcelona January 2027 (powered by InnoIT)",
-      "deadline": "2026-12-31",
-      "source": "callfordataspeakers",
-      "score": 0.32,
-      "url": "https://sessionize.com/power-bi-fabric-barcelona-jan-2027",
-      "travel_sponsorship": "unknown",
-      "location": "InnoIT, Carrer de la Diputaci\u00f3, 280, Bajos 2\u00aa, Eixample, 08009 Barcelona"
-    },
-    {
       "title": "Pittsburgh Data UGs",
       "deadline": "2027-01-01",
       "source": "callfordataspeakers",
@@ -3779,6 +3869,15 @@
       "url": "https://sessionize.com/pittsburgh-data-ugs-2027",
       "travel_sponsorship": "unknown",
       "location": "162 East Bridge St, Homestead, PA 15120"
+    },
+    {
+      "title": "React Summit Asia",
+      "deadline": "2027-01-04",
+      "source": "confs.tech",
+      "score": 0.277,
+      "url": "https://gitnation.com/events/react-summit-asia/cfp",
+      "travel_sponsorship": "unknown",
+      "location": "Singapore, Singapore"
     },
     {
       "title": "Scenic City Summit",
@@ -3799,6 +3898,24 @@
       "location": "Virtual"
     },
     {
+      "title": "AI Coding Summit Asia",
+      "deadline": "2027-01-12",
+      "source": "confs.tech",
+      "score": 0.316,
+      "url": "https://gitnation.com/events/ai-coding-summit-singapore-2027/cfp",
+      "travel_sponsorship": "unknown",
+      "location": "Singapore, Singapore"
+    },
+    {
+      "title": "3rd International Conference on Artificial Intelligence and Data Science",
+      "deadline": "2027-01-18",
+      "source": "confs.tech",
+      "score": 0.353,
+      "url": "https://datascience.averconferences.com/abstract.php",
+      "travel_sponsorship": "unknown",
+      "location": "Dubai, United Arab Emirates"
+    },
+    {
       "title": "Data Engineers in Toronto",
       "deadline": "2027-01-19",
       "source": "callfordataspeakers",
@@ -3808,10 +3925,19 @@
       "location": "Virtual / Online"
     },
     {
+      "title": "AI in Production",
+      "deadline": "2027-01-29",
+      "source": "confs.tech",
+      "score": 0.41,
+      "url": "https://ai-in-production.jumpingrivers.com/#abstracts",
+      "travel_sponsorship": "unknown",
+      "location": "Newcastle-Upon-Tyne, U.K."
+    },
+    {
       "title": "Data Saturday #93 - Brisbane 2027",
       "deadline": "2027-01-31",
       "source": "callfordataspeakers",
-      "score": 0.363,
+      "score": 0.393,
       "url": "https://sessionize.com/data-saturday-93-brisbane-2027",
       "travel_sponsorship": "unknown",
       "location": "Brisbane, Australia"
@@ -3820,28 +3946,10 @@
       "title": "Data Conference Switzerland 2027",
       "deadline": "2027-01-31",
       "source": "callfordataspeakers",
-      "score": 0.264,
+      "score": 0.294,
       "url": "https://sessionize.com/data-conference-switzerland-2027",
       "travel_sponsorship": "partial",
       "location": "Z\u00fcrich, Switzerland"
-    },
-    {
-      "title": "Power BI & Fabric Barcelona March 2027 \u2013 English Edition",
-      "deadline": "2027-03-04",
-      "source": "callfordataspeakers",
-      "score": 0.206,
-      "url": "https://sessionize.com/power-bi-fabric-barcelona-mar-2027",
-      "travel_sponsorship": "unknown",
-      "location": "La Fabrica &Co, Carrer del Doctor Trueta, 193, Sant Mart\u00ed, 08005 Barcelona"
-    },
-    {
-      "title": "Day of Data Jacksonville 2027",
-      "deadline": "2027-04-01",
-      "source": "callfordataspeakers",
-      "score": 0.219,
-      "url": "https://sessionize.com/dodjax2027",
-      "travel_sponsorship": "unknown",
-      "location": "Davis College of Business & Technology, Jacksonville University"
     }
   ]
 }
